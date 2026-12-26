@@ -1607,15 +1607,11 @@ main:focus {
 }
 
 .product-description {
-  display: -webkit-box;
-  flex: 1;
+  flex: 1 0 auto;
   margin-bottom: 14px;
-  overflow: hidden;
   color: var(--muted);
   font-size: 0.79rem;
   line-height: 1.58;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
 }
 
 .product-specs {
