@@ -297,9 +297,23 @@ const renderSubfilters = () => {
 
 const productCardHtml = (product) => {
   const title = product.displayTitle || product.name || product.model;
+  const imageAlt = product.imageIsRepresentative
+    ? `Representative image for ${title}`
+    : title;
+  const imageNote = product.imageIsRepresentative
+    ? '<span class="product-media-note">Series image</span>'
+    : "";
   const image = product.image
-    ? `<img src="${escapeHtml(product.image)}" alt="${escapeHtml(title)}" width="720" height="720" loading="lazy" decoding="async" />`
-    : `<div class="product-placeholder"><span>${escapeHtml(product.category)}</span><strong>${escapeHtml(product.model)}</strong></div>`;
+    ? `<img src="${escapeHtml(product.image)}" alt="${escapeHtml(imageAlt)}" width="720" height="720" loading="lazy" decoding="async" />${imageNote}`
+    : `<div class="product-placeholder">
+        <svg class="product-placeholder-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="9" y="13" width="46" height="36" rx="5"></rect>
+          <circle cx="22" cy="25" r="4"></circle>
+          <path d="M13 44l14-14 9 9 7-7 9 12"></path>
+        </svg>
+        <strong>${escapeHtml(product.model)}</strong>
+        <span>Product photo available on request</span>
+      </div>`;
   const specs = (product.specs || []).slice(0, 3).map(
     (spec) => `<div><dt>${escapeHtml(spec.label)}</dt><dd>${escapeHtml(spec.value)}</dd></div>`
   ).join("");
@@ -308,7 +322,7 @@ const productCardHtml = (product) => {
     <article class="product-card catalog-card" data-primary="${escapeHtml(product.primaryCategory)}">
       <div class="product-media${product.image ? "" : " product-media--placeholder"}">
         ${image}
-        <span>${escapeHtml(product.category)}</span>
+        <span class="product-media-category">${escapeHtml(product.category)}</span>
       </div>
       <div class="product-body">
         <p class="product-category">${escapeHtml(product.primaryCategory)}</p>

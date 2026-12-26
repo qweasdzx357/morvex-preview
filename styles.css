@@ -511,7 +511,7 @@ main:focus {
   object-fit: cover;
 }
 
-.product-media span {
+.product-media-category {
   position: absolute;
   top: 12px;
   left: 12px;
@@ -1548,13 +1548,29 @@ main:focus {
   padding: 18px;
 }
 
-.catalog-card .product-media > span {
+.catalog-card .product-media-category {
   background: var(--blue);
 }
 
-.catalog-card[data-primary="Solar Light"] .product-media > span {
+.catalog-card[data-primary="Solar Light"] .product-media-category {
   background: #d67400;
   color: var(--navy);
+}
+
+.product-media-note {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 5px 8px;
+  border: 1px solid rgba(23, 92, 211, 0.2);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #526174;
+  font-size: 0.56rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
 }
 
 .product-media--placeholder {
@@ -1565,9 +1581,23 @@ main:focus {
 
 .product-placeholder {
   display: grid;
-  gap: 6px;
+  align-content: center;
+  justify-items: center;
+  gap: 10px;
   padding: 24px;
+  color: #647286;
   text-align: center;
+}
+
+.product-placeholder-icon {
+  width: 54px;
+  height: 54px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  opacity: 0.48;
 }
 
 .product-placeholder span {
@@ -1575,14 +1605,17 @@ main:focus {
   display: block;
   padding: 0;
   background: transparent;
-  color: #465468;
-  font-size: 0.62rem;
-  letter-spacing: 0.08em;
+  color: #778496;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.45;
+  text-transform: none;
 }
 
 .product-placeholder strong {
-  color: #465468;
-  font-size: 1.05rem;
+  color: #35445a;
+  font-size: 1.15rem;
   letter-spacing: -0.02em;
 }
 
