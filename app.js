@@ -312,7 +312,7 @@ const productCardHtml = (product) => {
       <div class="product-body">
         <p class="product-category">${escapeHtml(product.primaryCategory)}</p>
         <h3>${escapeHtml(title)}</h3>
-        <p class="product-model">${escapeHtml(product.model)}</p>
+        ${title !== product.model ? `<p class="product-model">${escapeHtml(product.model)}</p>` : ""}
         <p class="product-description">${escapeHtml(product.description)}</p>
         ${specs ? `<dl class="product-specs">${specs}</dl>` : ""}
         <button class="text-button js-product" type="button" data-interest="${escapeHtml(product.primaryCategory)}" data-product="${escapeHtml(product.model)}">

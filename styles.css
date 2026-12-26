@@ -1489,7 +1489,7 @@ main:focus {
 }
 
 .catalog-filter.is-active span {
-  color: rgba(255, 255, 255, 0.72);
+  color: #ffffff;
 }
 
 .catalog-search {
@@ -1575,7 +1575,7 @@ main:focus {
   display: block;
   padding: 0;
   background: transparent;
-  color: #7b8797;
+  color: #465468;
   font-size: 0.62rem;
   letter-spacing: 0.08em;
 }
