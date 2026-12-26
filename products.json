@@ -80,7 +80,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/studio-003.webp",
+      "image": "studio-003.webp",
       "id": "p001",
       "categoryOrder": 0,
       "displayTitle": "RL14",
@@ -136,7 +136,7 @@
           "value": "6"
         }
       ],
-      "image": "assets/catalog/studio-004.webp",
+      "image": "studio-004.webp",
       "id": "p002",
       "categoryOrder": 0,
       "displayTitle": "RL18",
@@ -192,7 +192,7 @@
           "value": "6"
         }
       ],
-      "image": "assets/catalog/studio-005.webp",
+      "image": "studio-005.webp",
       "id": "p003",
       "categoryOrder": 0,
       "displayTitle": "RL21",
@@ -224,7 +224,7 @@
           "value": "66.5*38.5*38.5"
         }
       ],
-      "image": "assets/catalog/studio-006.webp",
+      "image": "studio-006.webp",
       "id": "p004",
       "categoryOrder": 0,
       "displayTitle": "M-320",
@@ -252,7 +252,7 @@
           "value": "Includes data cable, 20 gobos, projection cover"
         }
       ],
-      "image": "assets/catalog/studio-007.webp",
+      "image": "studio-007.webp",
       "id": "p005",
       "categoryOrder": 1,
       "displayTitle": "SL15-02",
@@ -280,7 +280,7 @@
           "value": "Includes data cable, 20 gobos, projection cover"
         }
       ],
-      "image": "assets/catalog/studio-008.webp",
+      "image": "studio-008.webp",
       "id": "p006",
       "categoryOrder": 1,
       "displayTitle": "SL15-03",
@@ -308,7 +308,7 @@
           "value": "Includes data cable, 20 gobos, projection cover"
         }
       ],
-      "image": "assets/catalog/studio-009.webp",
+      "image": "studio-009.webp",
       "id": "p007",
       "categoryOrder": 1,
       "displayTitle": "SL15-04",
@@ -336,7 +336,7 @@
           "value": "Includes data cable, 20 gobos, projection cover"
         }
       ],
-      "image": "assets/catalog/studio-010.webp",
+      "image": "studio-010.webp",
       "id": "p008",
       "categoryOrder": 1,
       "displayTitle": "SL15-05",
@@ -368,7 +368,7 @@
           "value": "Includes data cable, 11 gobos, projection cover"
         }
       ],
-      "image": "assets/catalog/studio-011.webp",
+      "image": "studio-011.webp",
       "id": "p009",
       "categoryOrder": 1,
       "displayTitle": "SL15-05 Macro Fill Light",
@@ -400,7 +400,7 @@
           "value": "Includes data cable, 12 gobos, projection cover"
         }
       ],
-      "image": "assets/catalog/studio-012.webp",
+      "image": "studio-012.webp",
       "id": "p010",
       "categoryOrder": 1,
       "displayTitle": "SL16",
@@ -432,7 +432,7 @@
           "value": "Includes data cable, 12 gobos, projection cover"
         }
       ],
-      "image": "assets/catalog/studio-013.webp",
+      "image": "studio-013.webp",
       "id": "p011",
       "categoryOrder": 1,
       "displayTitle": "SL17 (single light)",
@@ -464,7 +464,7 @@
           "value": "Includes data cable, 12 gobos, projection cover"
         }
       ],
-      "image": "assets/catalog/studio-014.webp",
+      "image": "studio-014.webp",
       "id": "p012",
       "categoryOrder": 1,
       "displayTitle": "SL17 (with reflector)",
@@ -521,7 +521,7 @@
           "value": "54.5*42.5*40cm"
         }
       ],
-      "image": "assets/catalog/catalog-002.webp",
+      "image": "catalog-002.webp",
       "id": "p013",
       "categoryOrder": 2,
       "displayTitle": "YM-C12 soft panel light, plug-in / rechargeable",
@@ -578,7 +578,7 @@
           "value": "54.5*28*50cm"
         }
       ],
-      "image": "assets/catalog/catalog-016.webp",
+      "image": "catalog-016.webp",
       "id": "p014",
       "categoryOrder": 2,
       "displayTitle": "YM-C16 soft panel light, plug-in / rechargeable",
@@ -635,7 +635,7 @@
           "value": "54.5*33*56.5cm"
         }
       ],
-      "image": "assets/catalog/catalog-030.webp",
+      "image": "catalog-030.webp",
       "id": "p015",
       "categoryOrder": 2,
       "displayTitle": "YM-C19 soft panel light, plug-in / rechargeable",
@@ -692,7 +692,7 @@
           "value": "59.5*41.5*52.5"
         }
       ],
-      "image": "assets/catalog/catalog-044.webp",
+      "image": "catalog-044.webp",
       "id": "p016",
       "categoryOrder": 2,
       "displayTitle": "YM-240PRO bi-color battery model",
@@ -749,7 +749,7 @@
           "value": "60*36*33.5CM"
         }
       ],
-      "image": "assets/catalog/catalog-310.webp",
+      "image": "catalog-310.webp",
       "id": "p017",
       "categoryOrder": 2,
       "displayTitle": "YM-K40 pocket light bi-color (no screen)",
@@ -806,7 +806,7 @@
           "value": "/"
         }
       ],
-      "image": "assets/catalog/catalog-324.webp",
+      "image": "catalog-324.webp",
       "id": "p018",
       "categoryOrder": 2,
       "displayTitle": "YM-C32 side-emitting + screen remote",
@@ -863,7 +863,7 @@
           "value": "57*40*50cm"
         }
       ],
-      "image": "assets/catalog/catalog-338.webp",
+      "image": "catalog-338.webp",
       "id": "p019",
       "categoryOrder": 2,
       "displayTitle": "YM-C36 side-emitting + screen remote",
@@ -920,7 +920,7 @@
           "value": "82*35.5*62.5"
         }
       ],
-      "image": "assets/catalog/catalog-408.webp",
+      "image": "catalog-408.webp",
       "id": "p020",
       "categoryOrder": 2,
       "displayTitle": "YM-B40 RGB full-color stick light 40W",
@@ -977,7 +977,7 @@
           "value": "82*24*54cm"
         }
       ],
-      "image": "assets/catalog/catalog-058.webp",
+      "image": "catalog-058.webp",
       "id": "p021",
       "categoryOrder": 3,
       "displayTitle": "LED sun light 100W",
@@ -1091,7 +1091,7 @@
           "value": "81*53*40cm"
         }
       ],
-      "image": "assets/catalog/catalog-086.webp",
+      "image": "catalog-086.webp",
       "id": "p023",
       "categoryOrder": 3,
       "displayTitle": "LED sun light 100W",
@@ -1148,7 +1148,7 @@
           "value": "82*24*54cm"
         }
       ],
-      "image": "assets/catalog/catalog-100.webp",
+      "image": "catalog-100.webp",
       "id": "p024",
       "categoryOrder": 3,
       "displayTitle": "100W sun light RGB",
@@ -1205,7 +1205,7 @@
           "value": "81*53*40cm"
         }
       ],
-      "image": "assets/catalog/catalog-114.webp",
+      "image": "catalog-114.webp",
       "id": "p025",
       "categoryOrder": 3,
       "displayTitle": "LED sun light 100W RGB",
@@ -1490,7 +1490,7 @@
           "value": "71*55.5*40"
         }
       ],
-      "image": "assets/catalog/catalog-184.webp",
+      "image": "catalog-184.webp",
       "id": "p030",
       "categoryOrder": 3,
       "displayTitle": "LED sun light 150W",
@@ -1547,7 +1547,7 @@
           "value": "52.5*48.5*71.5"
         }
       ],
-      "image": "assets/catalog/catalog-198.webp",
+      "image": "catalog-198.webp",
       "id": "p031",
       "categoryOrder": 3,
       "displayTitle": "COB sun light 150W",
@@ -1604,7 +1604,7 @@
           "value": "71*55.5*40"
         }
       ],
-      "image": "assets/catalog/catalog-212.webp",
+      "image": "catalog-212.webp",
       "id": "p032",
       "categoryOrder": 3,
       "displayTitle": "LED sun light 150W RGB",
@@ -1661,7 +1661,7 @@
           "value": "52.5*48.5*71.5"
         }
       ],
-      "image": "assets/catalog/catalog-226.webp",
+      "image": "catalog-226.webp",
       "id": "p033",
       "categoryOrder": 3,
       "displayTitle": "COB sun light 150W RGB + aluminum reflector",
@@ -1718,7 +1718,7 @@
           "value": "58.5*49.5*42CM"
         }
       ],
-      "image": "assets/catalog/catalog-240.webp",
+      "image": "catalog-240.webp",
       "id": "p034",
       "categoryOrder": 3,
       "displayTitle": "YM-70PRO bi-color hair light (Chinese standard)",
@@ -1775,7 +1775,7 @@
           "value": "70*42*56"
         }
       ],
-      "image": "assets/catalog/catalog-422.webp",
+      "image": "catalog-422.webp",
       "id": "p035",
       "categoryOrder": 3,
       "displayTitle": "YM-S60 handheld fill light 40W (bi-color, built-in battery)",
@@ -1832,7 +1832,7 @@
           "value": "70*42*56"
         }
       ],
-      "image": "assets/catalog/catalog-436.webp",
+      "image": "catalog-436.webp",
       "id": "p036",
       "categoryOrder": 3,
       "displayTitle": "YM-S60 handheld fill light 40W (RGB, built-in battery)",
@@ -1889,7 +1889,7 @@
           "value": "70*42*56cm"
         }
       ],
-      "image": "assets/catalog/catalog-450.webp",
+      "image": "catalog-450.webp",
       "id": "p037",
       "categoryOrder": 3,
       "displayTitle": "S100 handheld fill light 60W (bi-color, built-in battery)",
@@ -1946,7 +1946,7 @@
           "value": "70*42*56cm"
         }
       ],
-      "image": "assets/catalog/catalog-464.webp",
+      "image": "catalog-464.webp",
       "id": "p038",
       "categoryOrder": 3,
       "displayTitle": "S100 RGB handheld fill light 60W (built-in battery)",
@@ -2003,7 +2003,7 @@
           "value": "720*320*350mm"
         }
       ],
-      "image": "assets/catalog/catalog-478.webp",
+      "image": "catalog-478.webp",
       "id": "p039",
       "categoryOrder": 3,
       "displayTitle": "LT18-1000 60W handheld fill light with built-in battery",
@@ -2060,7 +2060,7 @@
           "value": "58.5*49.5*42CM"
         }
       ],
-      "image": "assets/catalog/catalog-492.webp",
+      "image": "catalog-492.webp",
       "id": "p040",
       "categoryOrder": 3,
       "displayTitle": "YM80PRO premium 2.4G hair light",
@@ -2092,7 +2092,7 @@
           "value": "Premium package"
         }
       ],
-      "image": "assets/catalog/studio-015.webp",
+      "image": "studio-015.webp",
       "id": "p041",
       "categoryOrder": 3,
       "displayTitle": "PL-100",
@@ -2124,7 +2124,7 @@
           "value": "Premium package"
         }
       ],
-      "image": "assets/catalog/studio-016.webp",
+      "image": "studio-016.webp",
       "id": "p042",
       "categoryOrder": 3,
       "displayTitle": "PL-200W",
@@ -2156,7 +2156,7 @@
           "value": "Premium package"
         }
       ],
-      "image": "assets/catalog/studio-017.webp",
+      "image": "studio-017.webp",
       "id": "p043",
       "categoryOrder": 3,
       "displayTitle": "PL-300W",
@@ -2188,7 +2188,7 @@
           "value": "Premium package + carrying bag"
         }
       ],
-      "image": "assets/catalog/studio-018.webp",
+      "image": "studio-018.webp",
       "id": "p044",
       "categoryOrder": 3,
       "displayTitle": "PL-500W",
@@ -2220,7 +2220,7 @@
           "value": "Bi-color + RGB, premium package"
         }
       ],
-      "image": "assets/catalog/studio-019.webp",
+      "image": "studio-019.webp",
       "id": "p045",
       "categoryOrder": 3,
       "displayTitle": "PL-100RGB",
@@ -2252,7 +2252,7 @@
           "value": "Bi-color + RGB, premium package"
         }
       ],
-      "image": "assets/catalog/studio-020.webp",
+      "image": "studio-020.webp",
       "id": "p046",
       "categoryOrder": 3,
       "displayTitle": "PL-200RGB",
@@ -2308,7 +2308,7 @@
           "value": "4"
         }
       ],
-      "image": "assets/catalog/studio-021.webp",
+      "image": "studio-021.webp",
       "id": "p047",
       "categoryOrder": 3,
       "displayTitle": "PL-300RGB",
@@ -2365,7 +2365,7 @@
           "value": "47*47*62"
         }
       ],
-      "image": "assets/catalog/catalog-254.webp",
+      "image": "catalog-254.webp",
       "id": "p048",
       "categoryOrder": 4,
       "displayTitle": "YM-200 magnetic bi-color",
@@ -2422,7 +2422,7 @@
           "value": "47*47*62"
         }
       ],
-      "image": "assets/catalog/catalog-268.webp",
+      "image": "catalog-268.webp",
       "id": "p049",
       "categoryOrder": 4,
       "displayTitle": "YM-200 magnetic RGB",
@@ -2479,7 +2479,7 @@
           "value": "47*47*62"
         }
       ],
-      "image": "assets/catalog/catalog-282.webp",
+      "image": "catalog-282.webp",
       "id": "p050",
       "categoryOrder": 4,
       "displayTitle": "YM-200 Bluetooth magnetic bi-color",
@@ -2536,7 +2536,7 @@
           "value": "47*47*62"
         }
       ],
-      "image": "assets/catalog/catalog-296.webp",
+      "image": "catalog-296.webp",
       "id": "p051",
       "categoryOrder": 4,
       "displayTitle": "YM-200 Bluetooth magnetic RGB",
@@ -2593,7 +2593,7 @@
           "value": "57.5X54X35.5"
         }
       ],
-      "image": "assets/catalog/catalog-352.webp",
+      "image": "catalog-352.webp",
       "id": "p052",
       "categoryOrder": 4,
       "displayTitle": "YM200D Bluetooth cage (bi-color, built-in battery), ABS",
@@ -2650,7 +2650,7 @@
           "value": "57.5X54X35.5"
         }
       ],
-      "image": "assets/catalog/catalog-366.webp",
+      "image": "catalog-366.webp",
       "id": "p053",
       "categoryOrder": 4,
       "displayTitle": "YM200D Bluetooth cage (RGB, built-in battery), ABS",
@@ -2707,7 +2707,7 @@
           "value": "47*47*62"
         }
       ],
-      "image": "assets/catalog/catalog-380.webp",
+      "image": "catalog-380.webp",
       "id": "p054",
       "categoryOrder": 4,
       "displayTitle": "YM-300 Bluetooth bi-color built-in battery (no blister pack, PP)",
@@ -2764,7 +2764,7 @@
           "value": "47*47*62"
         }
       ],
-      "image": "assets/catalog/catalog-394.webp",
+      "image": "catalog-394.webp",
       "id": "p055",
       "categoryOrder": 4,
       "displayTitle": "YM-300 Bluetooth RGB built-in battery (no blister pack, PP)",
@@ -2797,7 +2797,7 @@
           "value": "35"
         }
       ],
-      "image": "assets/catalog/catalog-506.webp",
+      "image": "catalog-506.webp",
       "id": "p056",
       "categoryOrder": 5,
       "displayTitle": "2.1M matte stand",
@@ -2830,7 +2830,7 @@
           "value": "25"
         }
       ],
-      "image": "assets/catalog/catalog-513.webp",
+      "image": "catalog-513.webp",
       "id": "p057",
       "categoryOrder": 5,
       "displayTitle": "2.1M matte heavy-duty stand",
@@ -2854,7 +2854,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/studio-022.webp",
+      "image": "studio-022.webp",
       "id": "p058",
       "categoryOrder": 5,
       "displayTitle": "Stainless steel 2.8 m",
@@ -2895,7 +2895,7 @@
           "value": "20"
         }
       ],
-      "image": "assets/catalog/catalog-520.webp",
+      "image": "catalog-520.webp",
       "id": "p059",
       "categoryOrder": 6,
       "displayTitle": "30 cm mini grid softbox",
@@ -2936,7 +2936,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/catalog-527.webp",
+      "image": "catalog-527.webp",
       "id": "p060",
       "categoryOrder": 6,
       "displayTitle": "65 cm spherical softbox",
@@ -2977,7 +2977,7 @@
           "value": "15"
         }
       ],
-      "image": "assets/catalog/catalog-534.webp",
+      "image": "catalog-534.webp",
       "id": "p061",
       "categoryOrder": 6,
       "displayTitle": "60 cm grid softbox",
@@ -3033,7 +3033,7 @@
           "value": "charger-USB"
         }
       ],
-      "image": "assets/catalog/solar-005.webp",
+      "image": "solar-005.webp",
       "id": "p062",
       "categoryOrder": 7,
       "displayTitle": "ZS506-200",
@@ -3089,7 +3089,7 @@
           "value": "charger-USB"
         }
       ],
-      "image": "assets/catalog/solar-006.webp",
+      "image": "solar-006.webp",
       "id": "p063",
       "categoryOrder": 7,
       "displayTitle": "ZS507-200",
@@ -3145,7 +3145,7 @@
           "value": "charger-USB"
         }
       ],
-      "image": "assets/catalog/solar-007.webp",
+      "image": "solar-007.webp",
       "id": "p064",
       "categoryOrder": 7,
       "displayTitle": "ZS518-100",
@@ -3173,7 +3173,7 @@
           "value": "12.5 kg"
         }
       ],
-      "image": "assets/catalog/solar-008.webp",
+      "image": "solar-008.webp",
       "id": "p065",
       "categoryOrder": 7,
       "displayTitle": "ZS520-200",
@@ -3221,7 +3221,7 @@
           "value": "14 kg"
         }
       ],
-      "image": "assets/catalog/solar-009.webp",
+      "image": "solar-009.webp",
       "id": "p066",
       "categoryOrder": 7,
       "displayTitle": "ZS520-300",
@@ -3333,7 +3333,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/solar-014.webp",
+      "image": "solar-014.webp",
       "id": "p068",
       "categoryOrder": 8,
       "displayTitle": "ZS606-40",
@@ -3445,7 +3445,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/solar-016.webp",
+      "image": "solar-016.webp",
       "id": "p070",
       "categoryOrder": 8,
       "displayTitle": "ZS606-100",
@@ -3613,7 +3613,7 @@
           "value": "0"
         }
       ],
-      "image": "assets/catalog/solar-019.webp",
+      "image": "solar-019.webp",
       "id": "p073",
       "categoryOrder": 8,
       "displayTitle": "XDCQ-100",
@@ -3781,7 +3781,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/solar-022.webp",
+      "image": "solar-022.webp",
       "id": "p076",
       "categoryOrder": 8,
       "displayTitle": "ZS607-60",
@@ -4061,7 +4061,7 @@
           "value": "550*350*325MM*10pcs"
         }
       ],
-      "image": "assets/catalog/solar-027.webp",
+      "image": "solar-027.webp",
       "id": "p081",
       "categoryOrder": 8,
       "displayTitle": "BMTK-200",
@@ -4229,7 +4229,7 @@
           "value": "6"
         }
       ],
-      "image": "assets/catalog/solar-030.webp",
+      "image": "solar-030.webp",
       "id": "p084",
       "categoryOrder": 8,
       "displayTitle": "ZS620-200",
@@ -4453,7 +4453,7 @@
           "value": "6"
         }
       ],
-      "image": "assets/catalog/solar-034.webp",
+      "image": "solar-034.webp",
       "id": "p088",
       "categoryOrder": 8,
       "displayTitle": "ZS615-200",
@@ -4621,7 +4621,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/solar-037.webp",
+      "image": "solar-037.webp",
       "id": "p091",
       "categoryOrder": 8,
       "displayTitle": "ZS608-40",
@@ -4677,7 +4677,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/solar-038.webp",
+      "image": "solar-038.webp",
       "id": "p092",
       "categoryOrder": 8,
       "displayTitle": "ZS608-60",
@@ -4901,7 +4901,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/solar-042.webp",
+      "image": "solar-042.webp",
       "id": "p096",
       "categoryOrder": 8,
       "displayTitle": "ZS616-60",
@@ -5237,7 +5237,7 @@
           "value": "10"
         }
       ],
-      "image": "assets/catalog/solar-048.webp",
+      "image": "solar-048.webp",
       "id": "p102",
       "categoryOrder": 8,
       "displayTitle": "ZS626-200",
@@ -5517,7 +5517,7 @@
           "value": "Bracket | 5m cable | Remote | Screws"
         }
       ],
-      "image": "assets/catalog/solar-053.webp",
+      "image": "solar-053.webp",
       "id": "p107",
       "categoryOrder": 8,
       "displayTitle": "XM-300w",
@@ -5685,7 +5685,7 @@
           "value": "16-24H"
         }
       ],
-      "image": "assets/catalog/solar-056.webp",
+      "image": "solar-056.webp",
       "id": "p110",
       "categoryOrder": 8,
       "displayTitle": "CY-200W",
@@ -5853,7 +5853,7 @@
           "value": "Bracket | 5m cable | Remote | Screws"
         }
       ],
-      "image": "assets/catalog/solar-059.webp",
+      "image": "solar-059.webp",
       "id": "p113",
       "categoryOrder": 8,
       "displayTitle": "ZS611-100",
@@ -5909,7 +5909,7 @@
           "value": "Bracket | 5m cable | Remote | Screws"
         }
       ],
-      "image": "assets/catalog/solar-060.webp",
+      "image": "solar-060.webp",
       "id": "p114",
       "categoryOrder": 8,
       "displayTitle": "ZS611-200",
@@ -5965,7 +5965,7 @@
           "value": "Bracket | 5m cable | Remote | Screws"
         }
       ],
-      "image": "assets/catalog/solar-061.webp",
+      "image": "solar-061.webp",
       "id": "p115",
       "categoryOrder": 8,
       "displayTitle": "ZS611-300",
@@ -6021,7 +6021,7 @@
           "value": "Bracket | 5m cable | Remote | Screws"
         }
       ],
-      "image": "assets/catalog/solar-062.webp",
+      "image": "solar-062.webp",
       "id": "p116",
       "categoryOrder": 8,
       "displayTitle": "ZS611-100A",
@@ -6357,7 +6357,7 @@
           "value": "16-24H\""
         }
       ],
-      "image": "assets/catalog/solar-068.webp",
+      "image": "solar-068.webp",
       "id": "p122",
       "categoryOrder": 8,
       "displayTitle": "ZS613-200",
@@ -6525,7 +6525,7 @@
           "value": "16-24H"
         }
       ],
-      "image": "assets/catalog/solar-071.webp",
+      "image": "solar-071.webp",
       "id": "p125",
       "categoryOrder": 8,
       "displayTitle": "ZS619-200",
@@ -6749,7 +6749,7 @@
           "value": "16-24H"
         }
       ],
-      "image": "assets/catalog/solar-075.webp",
+      "image": "solar-075.webp",
       "id": "p129",
       "categoryOrder": 8,
       "displayTitle": "ZS619-600",
@@ -6917,7 +6917,7 @@
           "value": "18-26H"
         }
       ],
-      "image": "assets/catalog/solar-078.webp",
+      "image": "solar-078.webp",
       "id": "p132",
       "categoryOrder": 8,
       "displayTitle": "ZS612-300",
@@ -6973,7 +6973,7 @@
           "value": "18–26 hours"
         }
       ],
-      "image": "assets/catalog/solar-079.webp",
+      "image": "solar-079.webp",
       "id": "p133",
       "categoryOrder": 8,
       "displayTitle": "ZS612-400",
@@ -7029,7 +7029,7 @@
           "value": "18–26 hours"
         }
       ],
-      "image": "assets/catalog/solar-080.webp",
+      "image": "solar-080.webp",
       "id": "p134",
       "categoryOrder": 8,
       "displayTitle": "ZS612-500",
@@ -7085,7 +7085,7 @@
           "value": "18–26 hours"
         }
       ],
-      "image": "assets/catalog/solar-081.webp",
+      "image": "solar-081.webp",
       "id": "p135",
       "categoryOrder": 8,
       "displayTitle": "ZS612-600",
