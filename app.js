@@ -245,11 +245,12 @@ const catalogCards = document.querySelectorAll("[data-catalog-primary]");
 const categoryOrder = catalogData.categories || [];
 const categoryCounts = catalogData.stats?.categories || {};
 const primaryCounts = catalogData.stats?.primary || {};
+const catalogBatchSize = 12;
 const catalogState = {
   primary: "all",
   category: "all",
   query: "",
-  visible: 12,
+  visible: catalogBatchSize,
 };
 
 const escapeHtml = (value) =>
@@ -286,10 +287,10 @@ const renderSubfilters = () => {
   });
 
   catalogSubfilters.innerHTML = [
-    `<button class="catalog-subfilter${catalogState.category === "all" ? " is-active" : ""}" type="button" data-category="all">All categories</button>`,
+    `<button class="catalog-subfilter${catalogState.category === "all" ? " is-active" : ""}" type="button" data-category="all" aria-controls="catalog-grid" aria-pressed="${catalogState.category === "all"}">All categories</button>`,
     ...available.map(
       (category) =>
-        `<button class="catalog-subfilter${catalogState.category === category ? " is-active" : ""}" type="button" data-category="${escapeHtml(category)}">${escapeHtml(category)} <span>${categoryCounts[category] || 0}</span></button>`
+        `<button class="catalog-subfilter${catalogState.category === category ? " is-active" : ""}" type="button" data-category="${escapeHtml(category)}" aria-controls="catalog-grid" aria-pressed="${catalogState.category === category}">${escapeHtml(category)} <span>${categoryCounts[category] || 0}</span></button>`
     ),
   ].join("");
 };
@@ -297,7 +298,7 @@ const renderSubfilters = () => {
 const productCardHtml = (product) => {
   const title = product.displayTitle || product.name || product.model;
   const image = product.image
-    ? `<img src="${escapeHtml(product.image)}" alt="${escapeHtml(title)}" width="720" height="720" loading="lazy" />`
+    ? `<img src="${escapeHtml(product.image)}" alt="${escapeHtml(title)}" width="720" height="720" loading="lazy" decoding="async" />`
     : `<div class="product-placeholder"><span>${escapeHtml(product.category)}</span><strong>${escapeHtml(product.model)}</strong></div>`;
   const specs = (product.specs || []).slice(0, 3).map(
     (spec) => `<div><dt>${escapeHtml(spec.label)}</dt><dd>${escapeHtml(spec.value)}</dd></div>`
@@ -326,7 +327,14 @@ const renderCatalog = () => {
   if (!catalogGrid) return;
   const products = filteredProducts();
   const shown = products.slice(0, catalogState.visible);
-  catalogGrid.innerHTML = shown.map(productCardHtml).join("");
+  catalogGrid.innerHTML = products.length
+    ? shown.map(productCardHtml).join("")
+    : `
+      <div class="catalog-empty">
+        <strong>No products match this filter.</strong>
+        <p>Try another model, division or category.</p>
+        <button class="button button--secondary" type="button" data-clear-filters>Clear filters</button>
+      </div>`;
   if (catalogSummary) {
     catalogSummary.textContent = products.length
       ? `Showing ${shown.length} of ${products.length} products`
@@ -335,7 +343,8 @@ const renderCatalog = () => {
   if (catalogCount) catalogCount.textContent = `${products.length} products`;
   if (catalogLoadMore) {
     catalogLoadMore.hidden = shown.length >= products.length;
-    catalogLoadMore.textContent = `Show more products (${Math.min(12, products.length - shown.length)} remaining)`;
+    const remaining = products.length - shown.length;
+    catalogLoadMore.textContent = `Show ${Math.min(catalogBatchSize, remaining)} more (${remaining} remaining)`;
   }
   renderSubfilters();
 };
@@ -343,10 +352,12 @@ const renderCatalog = () => {
 const setCatalogPrimary = (primary) => {
   catalogState.primary = normalizePrimary(primary);
   catalogState.category = "all";
-  catalogState.visible = 12;
+  catalogState.visible = catalogBatchSize;
   catalogPrimaryButtons.forEach((button) => {
     if (!button.classList.contains("catalog-filter")) return;
-    button.classList.toggle("is-active", normalizePrimary(button.dataset.primary) === catalogState.primary);
+    const isActive = normalizePrimary(button.dataset.primary) === catalogState.primary;
+    button.classList.toggle("is-active", isActive);
+    button.setAttribute("aria-pressed", String(isActive));
   });
   renderCatalog();
 };
@@ -371,19 +382,26 @@ catalogSubfilters?.addEventListener("click", (event) => {
   const button = event.target.closest("[data-category]");
   if (!button) return;
   catalogState.category = button.dataset.category;
-  catalogState.visible = 12;
+  catalogState.visible = catalogBatchSize;
   renderCatalog();
 });
 
 catalogSearch?.addEventListener("input", () => {
   catalogState.query = catalogSearch.value;
-  catalogState.visible = 12;
+  catalogState.visible = catalogBatchSize;
   renderCatalog();
 });
 
 catalogLoadMore?.addEventListener("click", () => {
-  catalogState.visible += 12;
+  catalogState.visible += catalogBatchSize;
   renderCatalog();
+});
+
+catalogGrid?.addEventListener("click", (event) => {
+  if (!event.target.closest("[data-clear-filters]")) return;
+  catalogState.query = "";
+  if (catalogSearch) catalogSearch.value = "";
+  setCatalogPrimary("all");
 });
 
 if (catalogData.products.length) renderCatalog();

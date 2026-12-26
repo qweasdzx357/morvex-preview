@@ -1612,6 +1612,8 @@ main:focus {
   color: var(--muted);
   font-size: 0.79rem;
   line-height: 1.58;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
 }
 
 .product-specs {
@@ -1637,6 +1639,29 @@ main:focus {
   color: #344156;
   font-weight: 700;
   text-align: right;
+  overflow-wrap: anywhere;
+}
+
+
+.catalog-empty {
+  grid-column: 1 / -1;
+  padding: 48px 24px;
+  border: 1px dashed #b8c4d2;
+  border-radius: 5px;
+  background: var(--surface);
+  text-align: center;
+}
+
+.catalog-empty strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.catalog-empty p {
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 0.8rem;
 }
 
 .catalog-footer {

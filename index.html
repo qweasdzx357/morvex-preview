@@ -9,11 +9,29 @@
     />
     <meta name="theme-color" content="#ffffff" />
     <title>MORVEX | Studio and Solar Lighting for Brands and Distributors</title>
+    <link rel="canonical" href="https://qweasdzx357.github.io/morvex-preview/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MORVEX" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="MORVEX | Studio and Solar Lighting for Brands and Distributors" />
+    <meta property="og:description" content="MORVEX studio lighting and solar lighting for brands, distributors and OEM or ODM programs." />
+    <meta property="og:url" content="https://qweasdzx357.github.io/morvex-preview/" />
+    <meta property="og:image" content="https://qweasdzx357.github.io/morvex-preview/rgb-18.webp" />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1100" />
+    <meta property="og:image:height" content="825" />
+    <meta property="og:image:alt" content="MORVEX studio lighting and product packaging" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MORVEX | Studio and Solar Lighting for Brands and Distributors" />
+    <meta name="twitter:description" content="MORVEX studio lighting and solar lighting for brands, distributors and OEM or ODM programs." />
+    <meta name="twitter:image" content="https://qweasdzx357.github.io/morvex-preview/rgb-18.webp" />
+    <meta name="twitter:image:alt" content="MORVEX studio lighting and product packaging" />
+    <link rel="preload" as="image" href="rgb-18.webp" fetchpriority="high" />
     <link rel="icon" href="morvex-logo-blue.png" type="image/png" />
-    <link rel="stylesheet" href="styles.css?v=10" />
-    <script src="site-config.js?v=10" defer></script>
-    <script src="products.js?v=10" defer></script>
-    <script src="app.js?v=10" defer></script>
+    <link rel="stylesheet" href="styles.css?v=11" />
+    <script src="site-config.js?v=11" defer></script>
+    <script src="products.js?v=11" defer></script>
+    <script src="app.js?v=11" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -184,19 +202,19 @@
 
             <div class="catalog-toolbar">
               <div class="catalog-primary-filters" role="group" aria-label="Product division">
-                <button class="catalog-filter is-active" type="button" data-primary="all">
+                <button class="catalog-filter is-active" type="button" data-primary="all" aria-controls="catalog-grid" aria-pressed="true">
                   All products <span>135</span>
                 </button>
-                <button class="catalog-filter" type="button" data-primary="Photography &amp; Studio Lighting">
+                <button class="catalog-filter" type="button" data-primary="Photography &amp; Studio Lighting" aria-controls="catalog-grid" aria-pressed="false">
                   Studio <span>61</span>
                 </button>
-                <button class="catalog-filter" type="button" data-primary="Solar Light">
+                <button class="catalog-filter" type="button" data-primary="Solar Light" aria-controls="catalog-grid" aria-pressed="false">
                   Solar <span>74</span>
                 </button>
               </div>
               <label class="catalog-search">
                 <span class="visually-hidden">Search products</span>
-                <input id="catalog-search" type="search" placeholder="Search model or category" />
+                <input id="catalog-search" type="search" placeholder="Search model or category" aria-controls="catalog-grid" autocomplete="off" spellcheck="false" />
               </label>
             </div>
 
@@ -204,7 +222,7 @@
             <div class="product-grid catalog-grid" id="catalog-grid"></div>
 
             <div class="catalog-footer">
-              <p id="catalog-summary">Showing 12 of 135 products</p>
+              <p id="catalog-summary" role="status" aria-live="polite">Showing 12 of 135 products</p>
               <button class="button button--secondary" id="catalog-load-more" type="button">
                 Show more products
               </button>
