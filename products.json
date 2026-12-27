@@ -37,7 +37,7 @@
       "category": "Ring Light",
       "model": "RL14",
       "name": "RL14",
-      "description": "14‑inch bi‑color ring light,36W high CRI,remote dimming,with 3 phone clips for live‑stream & portrait lighting.",
+      "description": "14‑inch bi‑color ring light, 36W high CRI, remote dimming, with 3 phone clips for live‑stream & portrait lighting.",
       "specs": [
         {
           "label": "Power",
@@ -45,11 +45,11 @@
         },
         {
           "label": "Color temperature",
-          "value": "2700-6500K"
+          "value": "2700–6500K"
         },
         {
           "label": "Input voltage",
-          "value": "85V-245V"
+          "value": "85V–245V"
         },
         {
           "label": "Lumens",
@@ -57,11 +57,11 @@
         },
         {
           "label": "Dimming range",
-          "value": "1%-100%"
+          "value": "1–100%"
         },
         {
           "label": "Packaging",
-          "value": "78 × 43.5 × 44.5"
+          "value": "78 × 43.5 × 44.5 cm"
         },
         {
           "label": "Packing quantity",
@@ -69,7 +69,7 @@
         },
         {
           "label": "Output current",
-          "value": "500mA"
+          "value": "500 mA"
         },
         {
           "label": "Output voltage",
@@ -77,14 +77,14 @@
         },
         {
           "label": "CRI",
-          "value": "≧95"
+          "value": "≥95"
         }
       ],
       "image": "ring-rl14-series.webp",
       "id": "p001",
       "categoryOrder": 0,
       "displayTitle": "RL14",
-      "searchText": "rl14 rl14 ring light photography & studio lighting 14‑inch bi‑color ring light,36w high cri,remote dimming,with 3 phone clips for live‑stream & portrait lighting.",
+      "searchText": "rl14 rl14 ring light photography & studio lighting 14‑inch bi‑color ring light, 36w high cri, remote dimming, with 3 phone clips for live‑stream & portrait lighting.",
       "imageIsRepresentative": true
     },
     {
@@ -102,11 +102,11 @@
         },
         {
           "label": "Color temperature",
-          "value": "2700-6500K"
+          "value": "2700–6500K"
         },
         {
           "label": "Input voltage",
-          "value": "85V-245V"
+          "value": "85V–245V"
         },
         {
           "label": "Lumens",
@@ -114,11 +114,11 @@
         },
         {
           "label": "Dimming range",
-          "value": "1%-100%"
+          "value": "1–100%"
         },
         {
           "label": "Packaging",
-          "value": "480 × 85 × 495"
+          "value": "480 × 85 × 495 cm"
         },
         {
           "label": "Packing quantity",
@@ -126,7 +126,7 @@
         },
         {
           "label": "Output current",
-          "value": "650mA"
+          "value": "650 mA"
         },
         {
           "label": "Output voltage",
@@ -134,7 +134,7 @@
         },
         {
           "label": "CRI",
-          "value": "≧95"
+          "value": "≥95"
         }
       ],
       "image": "ring-rl18-series.webp",
@@ -159,11 +159,11 @@
         },
         {
           "label": "Color temperature",
-          "value": "2700-6500K"
+          "value": "2700–6500K"
         },
         {
           "label": "Input voltage",
-          "value": "85V-245V"
+          "value": "85V–245V"
         },
         {
           "label": "Lumens",
@@ -171,11 +171,11 @@
         },
         {
           "label": "Dimming range",
-          "value": "1%-100%"
+          "value": "1–100%"
         },
         {
           "label": "Packaging",
-          "value": "570 × 85 × 570"
+          "value": "570 × 85 × 570 cm"
         },
         {
           "label": "Packing quantity",
@@ -183,7 +183,7 @@
         },
         {
           "label": "Output current",
-          "value": "780mA"
+          "value": "780 mA"
         },
         {
           "label": "Output voltage",
@@ -191,7 +191,7 @@
         },
         {
           "label": "CRI",
-          "value": "≧95"
+          "value": "≥95"
         }
       ],
       "image": "ring-rl21-series.webp",
@@ -208,30 +208,42 @@
       "category": "Ring Light",
       "model": "M-320",
       "name": "M-320",
-      "description": "12.5‑inch bi‑color ring light,24W, knob & remote control, dimmable for live‑stream fill lighting.",
+      "description": "12.5‑inch bi‑color ring light, 24W, knob & remote control, dimmable for live‑stream fill lighting.",
       "specs": [
         {
           "label": "Power",
-          "value": "24W, 1–100% dimmable"
+          "value": "24W"
         },
         {
           "label": "Color temperature",
-          "value": "2700-6500k"
+          "value": "2700–6500K"
         },
         {
-          "label": "Input",
-          "value": "110–240V, ABS+PC"
+          "label": "Input voltage",
+          "value": "110–240V"
+        },
+        {
+          "label": "Dimming range",
+          "value": "1–100%"
+        },
+        {
+          "label": "Material",
+          "value": "ABS + PC"
+        },
+        {
+          "label": "Control",
+          "value": "Knob + remote"
         },
         {
           "label": "Packaging",
-          "value": "66.5 × 38.5 × 38.5"
+          "value": "66.5 × 38.5 × 38.5 cm"
         }
       ],
       "image": "ring-m320-series.webp",
       "id": "p004",
       "categoryOrder": 0,
       "displayTitle": "M-320",
-      "searchText": "m-320 m-320 ring light photography & studio lighting 12.5‑inch bi‑color ring light,24w, knob & remote control, dimmable for live‑stream fill lighting.",
+      "searchText": "m-320 m-320 ring light photography & studio lighting 12.5‑inch bi‑color ring light, 24w, knob & remote control, dimmable for live‑stream fill lighting.",
       "imageIsRepresentative": true
     },
     {
@@ -244,16 +256,24 @@
       "description": "SL15-02 Fill Light, 10W, 2700-6500K, for portrait and video shooting",
       "specs": [
         {
+          "label": "Power",
+          "value": "10W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "2700–6500K"
+        },
+        {
+          "label": "Package contents",
+          "value": "Data cable, 20 gobos, projection cover"
+        },
+        {
           "label": "Packaging",
-          "value": "Dia52*L156 mm"
+          "value": "Dia. 52 × L156 mm"
         },
         {
           "label": "Packing quantity",
           "value": "20"
-        },
-        {
-          "label": "Notes",
-          "value": "Includes data cable, 20 gobos, projection cover"
         }
       ],
       "image": "studio-007.webp",
@@ -273,16 +293,24 @@
       "description": "SL15-03 Adjustable CCT Fill Light, 2700-6500K, compact 10W, soft light for live streaming & portrait video",
       "specs": [
         {
+          "label": "Power",
+          "value": "10W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "2700–6500K"
+        },
+        {
+          "label": "Package contents",
+          "value": "Data cable, 20 gobos, projection cover"
+        },
+        {
           "label": "Packaging",
-          "value": "Dia52*L156 mm"
+          "value": "Dia. 52 × L156 mm"
         },
         {
           "label": "Packing quantity",
           "value": "20"
-        },
-        {
-          "label": "Notes",
-          "value": "Includes data cable, 20 gobos, projection cover"
         }
       ],
       "image": "studio-008.webp",
@@ -302,16 +330,24 @@
       "description": "SL15-04 Adjustable CCT Fill Light, 2700-6500K, compact 10W, soft light for live streaming & portrait video",
       "specs": [
         {
+          "label": "Power",
+          "value": "10W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "2700–6500K"
+        },
+        {
+          "label": "Package contents",
+          "value": "Data cable, 20 gobos, projection cover"
+        },
+        {
           "label": "Packaging",
-          "value": "Dia52*L156 mm"
+          "value": "Dia. 52 × L156 mm"
         },
         {
           "label": "Packing quantity",
           "value": "20"
-        },
-        {
-          "label": "Notes",
-          "value": "Includes data cable, 20 gobos, projection cover"
         }
       ],
       "image": "studio-009.webp",
@@ -331,16 +367,24 @@
       "description": "SL15-05 Adjustable CCT Fill Light, 2700-6500K, compact 10W, soft light for live streaming & portrait video",
       "specs": [
         {
+          "label": "Power",
+          "value": "10W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "2700–6500K"
+        },
+        {
+          "label": "Package contents",
+          "value": "Data cable, 20 gobos, projection cover"
+        },
+        {
           "label": "Packaging",
-          "value": "Dia52*L156 mm"
+          "value": "Dia. 52 × L156 mm"
         },
         {
           "label": "Packing quantity",
           "value": "20"
-        },
-        {
-          "label": "Notes",
-          "value": "Includes data cable, 20 gobos, projection cover"
         }
       ],
       "image": "studio-010.webp",
@@ -357,30 +401,42 @@
       "category": "Contrast Lamp",
       "model": "SL15-05 Macro",
       "name": "SL15-05 Macro Fill Light",
-      "description": "SL15-05 Macro Fill Light, 5W, CRI≥95Ra, Aluminum+PC, 5V power supply, ideal for macro & still shooting",
+      "description": "SL15-05 Macro Fill Light, 5W, CRI≥95Ra, Aluminum + PC, 5V power supply, ideal for macro & still shooting",
       "specs": [
         {
+          "label": "Power",
+          "value": "5W"
+        },
+        {
+          "label": "Operating voltage",
+          "value": "5V"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminum + PC"
+        },
+        {
+          "label": "Package contents",
+          "value": "Data cable, 11 gobos, projection cover"
+        },
+        {
           "label": "Packaging",
-          "value": "Dia29 × 530 mm"
+          "value": "Dia. 29 × 530 mm"
         },
         {
           "label": "Packing quantity",
           "value": "20"
         },
         {
-          "label": "Notes",
-          "value": "Includes data cable, 11 gobos, projection cover"
-        },
-        {
-          "label": "SL15-05 Macro light operating voltage",
-          "value": "5V, aluminum + PC, 5W, 13301 lm"
+          "label": "CRI",
+          "value": "≥95Ra"
         }
       ],
       "image": "studio-011.webp",
       "id": "p009",
       "categoryOrder": 1,
       "displayTitle": "SL15-05 Macro Fill Light",
-      "searchText": "sl15-05 macro sl15-05 macro fill light contrast lamp photography & studio lighting sl15-05 macro fill light, 5w, cri≥95ra, aluminum+pc, 5v power supply, ideal for macro & still shooting",
+      "searchText": "sl15-05 macro sl15-05 macro fill light contrast lamp photography & studio lighting sl15-05 macro fill light, 5w, cri≥95ra, aluminum + pc, 5v power supply, ideal for macro & still shooting",
       "imageIsRepresentative": false
     },
     {
@@ -393,6 +449,22 @@
       "description": "SL16 Fill Light, 30W, CRI≥95Ra, aluminum housing, 5V, for still life, portrait & video shooting",
       "specs": [
         {
+          "label": "Power",
+          "value": "30W"
+        },
+        {
+          "label": "Operating voltage",
+          "value": "5V"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminum"
+        },
+        {
+          "label": "Package contents",
+          "value": "Data cable, 12 gobos, projection cover"
+        },
+        {
           "label": "Packaging",
           "value": "φ63 × 179 mm"
         },
@@ -401,12 +473,8 @@
           "value": "20"
         },
         {
-          "label": "Notes",
-          "value": "Includes data cable, 12 gobos, projection cover"
-        },
-        {
-          "label": "SL16 contrast light operating voltage",
-          "value": "5V, aluminum, 30W"
+          "label": "CRI",
+          "value": "≥95Ra"
         }
       ],
       "image": "studio-012.webp",
@@ -423,8 +491,24 @@
       "category": "Contrast Lamp",
       "model": "SL17 (single light)",
       "name": "SL17 (single light)",
-      "description": "SL17 Fill Light, 30W white +18W RGB, CRI≥95Ra, aluminum housing, 5V, creative lighting for video & still shooting",
+      "description": "SL17 Fill Light, 30W white + 18W RGB, CRI≥95Ra, aluminum housing, 5V, creative lighting for video & still shooting",
       "specs": [
+        {
+          "label": "Power",
+          "value": "30W + 18W RGB"
+        },
+        {
+          "label": "Operating voltage",
+          "value": "5V"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminum"
+        },
+        {
+          "label": "Package contents",
+          "value": "Data cable, 12 gobos, projection cover"
+        },
         {
           "label": "Packaging",
           "value": "φ76 × 179 mm"
@@ -434,19 +518,15 @@
           "value": "20"
         },
         {
-          "label": "Notes",
-          "value": "Includes data cable, 12 gobos, projection cover"
-        },
-        {
-          "label": "SL17 contrast light operating voltage",
-          "value": "5V, aluminum, 30W + 18W RGB"
+          "label": "CRI",
+          "value": "≥95Ra"
         }
       ],
       "image": "studio-013.webp",
       "id": "p011",
       "categoryOrder": 1,
       "displayTitle": "SL17 (single light)",
-      "searchText": "sl17 (single light) sl17 (single light) contrast lamp photography & studio lighting sl17 fill light, 30w white +18w rgb, cri≥95ra, aluminum housing, 5v, creative lighting for video & still shooting",
+      "searchText": "sl17 (single light) sl17 (single light) contrast lamp photography & studio lighting sl17 fill light, 30w white + 18w rgb, cri≥95ra, aluminum housing, 5v, creative lighting for video & still shooting",
       "imageIsRepresentative": false
     },
     {
@@ -459,6 +539,22 @@
       "description": "SL17 Fill Light, 30W White + 18W RGB, CRI≥95Ra, aluminum housing, 5V, creative lighting for video & still shooting",
       "specs": [
         {
+          "label": "Power",
+          "value": "30W + 18W RGB"
+        },
+        {
+          "label": "Operating voltage",
+          "value": "5V"
+        },
+        {
+          "label": "Material",
+          "value": "Aluminum"
+        },
+        {
+          "label": "Package contents",
+          "value": "Data cable, 12 gobos, projection cover"
+        },
+        {
           "label": "Packaging",
           "value": "φ76 × 179 mm"
         },
@@ -467,12 +563,8 @@
           "value": "20"
         },
         {
-          "label": "Notes",
-          "value": "Includes data cable, 12 gobos, projection cover"
-        },
-        {
-          "label": "SL17 contrast light operating voltage",
-          "value": "5V, aluminum, 30W + 18W RGB"
+          "label": "CRI",
+          "value": "≥95Ra"
         }
       ],
       "image": "studio-014.webp",
@@ -493,16 +585,16 @@
       "description": "YM-C12 soft panel light, 10W, 2500-9900K adjustable, with desktop base, plug-in & rechargeable versions available.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "10W"
         },
         {
           "label": "Color temperature",
-          "value": "2500-9900k"
+          "value": "2500–9900K"
         },
         {
           "label": "Voltage",
-          "value": "5V2A"
+          "value": "5V 2A"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -511,10 +603,6 @@
         {
           "label": "LED count",
           "value": "40 white + 40 warm LEDs"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -527,10 +615,6 @@
         {
           "label": "Color box size",
           "value": "202 × 52 × 382 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-002.webp",
@@ -551,16 +635,16 @@
       "description": "YM-C16 soft panel light, 15W, 2500-9900K adjustable, with desktop base, plug-in & rechargeable versions available.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "15W"
         },
         {
           "label": "Color temperature",
-          "value": "2500-9900k"
+          "value": "2500–9900K"
         },
         {
           "label": "Voltage",
-          "value": "12V2.5A"
+          "value": "12V 2.5A"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -569,10 +653,6 @@
         {
           "label": "LED count",
           "value": "56 white + 56 warm LEDs"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -585,10 +665,6 @@
         {
           "label": "Color box size",
           "value": "263 × 52 × 484 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-016.webp",
@@ -609,16 +685,16 @@
       "description": "YM-C19 soft panel light, 20W, 2500-9900K adjustable, with desktop base, plug-in & rechargeable versions available.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
           "label": "Color temperature",
-          "value": "2500-9900k"
+          "value": "2500–9900K"
         },
         {
           "label": "Voltage",
-          "value": "12V2.5A"
+          "value": "12V 2.5A"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -627,10 +703,6 @@
         {
           "label": "LED count",
           "value": "70 white + 70 warm LEDs"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -643,10 +715,6 @@
         {
           "label": "Color box size",
           "value": "315 × 52 × 547 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-030.webp",
@@ -667,16 +735,16 @@
       "description": "YM-240PRO bi-color pocket light, 8W, 4000mAh battery for 5h, with barn doors & hot shoe.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "8W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "5V2A"
+          "value": "5V 2A"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -696,7 +764,7 @@
         },
         {
           "label": "Carton size",
-          "value": "59.5 × 41.5 × 52.5"
+          "value": "59.5 × 41.5 × 52.5 cm"
         },
         {
           "label": "Color box size",
@@ -704,7 +772,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "4000 mAh"
+          "value": "4,000 mAh"
         }
       ],
       "image": "catalog-044.webp",
@@ -725,16 +793,16 @@
       "description": "YM-K40 screenless bi-color pocket light, 40W, 3000-7000K adjustable, with diffuser & hot shoe, rechargeable.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "40W"
         },
         {
           "label": "Color temperature",
-          "value": "3000-7000K"
+          "value": "3000–7000K"
         },
         {
           "label": "Voltage",
-          "value": "110-240"
+          "value": "110–240V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -762,7 +830,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "2 × 1500 mAh"
+          "value": "2 × 1,500 mAh"
         }
       ],
       "image": "catalog-310.webp",
@@ -783,12 +851,12 @@
       "description": "YM-C32 side-emitting panel light, 20W, 3200-6500K adjustable, with screen & remote, plug-in.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
@@ -803,24 +871,12 @@
           "value": "144 LEDs"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote"
         },
         {
-          "label": "Carton size",
-          "value": "/"
-        },
-        {
           "label": "Color box size",
           "value": "448 × 355 × 55 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-324.webp",
@@ -841,12 +897,12 @@
       "description": "YM-C36 side-emitting panel light, 40W, 3200-6500K adjustable, with screen & remote, plug-in.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "40W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
@@ -861,10 +917,6 @@
           "value": "210 LEDs"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote"
         },
@@ -875,10 +927,6 @@
         {
           "label": "Color box size",
           "value": "49 × 39 × 6 cm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-338.webp",
@@ -899,16 +947,16 @@
       "description": "YM-B40 RGB light stick, 40W full color, 2500-9900K adjustable, Type-C rechargeable, portable handheld fill light.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "40W"
         },
         {
           "label": "Color temperature",
-          "value": "2500-9900k"
+          "value": "2500–9900K"
         },
         {
           "label": "Voltage",
-          "value": "TYPe-C"
+          "value": "Type-C"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -928,7 +976,7 @@
         },
         {
           "label": "Carton size",
-          "value": "82 × 35.5 × 62.5"
+          "value": "82 × 35.5 × 62.5 cm"
         },
         {
           "label": "Color box size",
@@ -936,7 +984,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "4 × 1500 mAh"
+          "value": "4 × 1,500 mAh"
         }
       ],
       "image": "catalog-408.webp",
@@ -957,16 +1005,16 @@
       "description": "100W LED sun light, 3200-6500K adjustable color temp, remote control, plug-in for live stream & photography.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "100W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -975,10 +1023,6 @@
         {
           "label": "LED count",
           "value": "120 LEDs"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -991,10 +1035,6 @@
         {
           "label": "Color box size",
           "value": "225 × 160 × 130 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-058.webp",
@@ -1015,16 +1055,16 @@
       "description": "COB Sun Light 100, 100W integrated COB, 3200-6500K adjustable, remote control, plug-in.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "100W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1033,10 +1073,6 @@
         {
           "label": "LED count",
           "value": "Integrated COB LED"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -1049,10 +1085,6 @@
         {
           "label": "Color box size",
           "value": "225 × 160 × 130 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-058-cob.webp",
@@ -1073,16 +1105,16 @@
       "description": "100W LED sun light, 3200-6500K adjustable, with remote & aluminum reflector, plug-in for shooting & live streaming.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "100W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1091,10 +1123,6 @@
         {
           "label": "LED count",
           "value": "120 LEDs"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -1107,10 +1135,6 @@
         {
           "label": "Color box size",
           "value": "38.5 × 26.16 cm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-086.webp",
@@ -1131,16 +1155,16 @@
       "description": "100W RGB sun light, 3200-6500K adjustable, with remote, plug-in colorful fill light for photography.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "100W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1149,10 +1173,6 @@
         {
           "label": "LED count",
           "value": "120 LEDs"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -1165,10 +1185,6 @@
         {
           "label": "Color box size",
           "value": "225 × 160 × 130 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-100.webp",
@@ -1189,16 +1205,16 @@
       "description": "100W RGB LED sun light, 3200-6500K adjustable, with remote & aluminum reflector, plug-in for colorful live fill lighting.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "100W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1207,10 +1223,6 @@
         {
           "label": "LED count",
           "value": "120 LEDs"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -1223,10 +1235,6 @@
         {
           "label": "Color box size",
           "value": "38.5 × 26.16 cm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-114.webp",
@@ -1247,16 +1255,16 @@
       "description": "YM-800BI tri-color COB light, 150W, 3200-7000K adjustable, with remote, plug-in for photography & live streaming.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "150W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-7000K"
+          "value": "3200–7000K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1267,24 +1275,16 @@
           "value": "Integrated COB LED"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote"
         },
         {
           "label": "Carton size",
-          "value": "71 × 55.5 × 40"
+          "value": "71 × 55.5 × 40 cm"
         },
         {
           "label": "Color box size",
-          "value": "19 × 13.7 × 26.5"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
+          "value": "19 × 13.7 × 26.5 cm"
         }
       ],
       "image": "catalog-800bi-bi-single.webp",
@@ -1305,16 +1305,16 @@
       "description": "150W COB sun light, 3200-7000K adjustable, with remote & aluminum reflector, plug-in for live & shooting.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "150W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-7000K"
+          "value": "3200–7000K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1325,24 +1325,16 @@
           "value": "Integrated COB LED"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote + aluminum reflector"
         },
         {
           "label": "Carton size",
-          "value": "52.5 × 48.5 × 71.5"
+          "value": "52.5 × 48.5 × 71.5 cm"
         },
         {
           "label": "Color box size",
           "value": "51 × 23.5 × 17.5c"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-800bi-bi-kit.webp",
@@ -1363,16 +1355,16 @@
       "description": "150W RGB COB sun light, 3200-7000K adjustable, with remote, plug-in colorful fill light for shooting & live streaming.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "150W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-7000K"
+          "value": "3200–7000K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1383,24 +1375,16 @@
           "value": "Integrated COB LED"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote"
         },
         {
           "label": "Carton size",
-          "value": "71 × 55.5 × 40"
+          "value": "71 × 55.5 × 40 cm"
         },
         {
           "label": "Color box size",
-          "value": "19 × 13.7 × 26.5"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
+          "value": "19 × 13.7 × 26.5 cm"
         }
       ],
       "image": "catalog-800bi-rgb-single.webp",
@@ -1421,16 +1405,16 @@
       "description": "150W RGB COB sun light, 3200-7000K adjustable, with remote & aluminum reflector, plug-in for colorful live & shooting.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "150W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-7000K"
+          "value": "3200–7000K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1441,24 +1425,16 @@
           "value": "Integrated COB LED"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote + aluminum reflector"
         },
         {
           "label": "Carton size",
-          "value": "52.5 × 48.5 × 71.5"
+          "value": "52.5 × 48.5 × 71.5 cm"
         },
         {
           "label": "Color box size",
           "value": "51 × 23.5 × 17.5c"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-800bi-rgb-kit.webp",
@@ -1479,16 +1455,16 @@
       "description": "150W COB sun light, 3200-7000K adjustable, with remote control, plug-in for live streaming & photography.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "150W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-7000K"
+          "value": "3200–7000K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1499,24 +1475,16 @@
           "value": "Integrated COB LED"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote"
         },
         {
           "label": "Carton size",
-          "value": "71 × 55.5 × 40"
+          "value": "71 × 55.5 × 40 cm"
         },
         {
           "label": "Color box size",
-          "value": "19 × 13.7 × 26.5"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
+          "value": "19 × 13.7 × 26.5 cm"
         }
       ],
       "image": "catalog-184.webp",
@@ -1537,16 +1505,16 @@
       "description": "150W COB sun light, 3200-7000K adjustable, with remote & aluminum reflector, plug-in for live & photography.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "150W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-7000K"
+          "value": "3200–7000K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1557,24 +1525,16 @@
           "value": "Integrated COB LED"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote + aluminum reflector"
         },
         {
           "label": "Carton size",
-          "value": "52.5 × 48.5 × 71.5"
+          "value": "52.5 × 48.5 × 71.5 cm"
         },
         {
           "label": "Color box size",
           "value": "51 × 23.5 × 17.5c"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-198.webp",
@@ -1595,16 +1555,16 @@
       "description": "150W RGB COB sun light, 3200-7000K adjustable, with remote, plug-in colorful fill light for live & shooting.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "150W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-7000K"
+          "value": "3200–7000K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1615,24 +1575,16 @@
           "value": "Integrated COB LED"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote"
         },
         {
           "label": "Carton size",
-          "value": "71 × 55.5 × 40"
+          "value": "71 × 55.5 × 40 cm"
         },
         {
           "label": "Color box size",
-          "value": "19 × 13.7 × 26.5"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
+          "value": "19 × 13.7 × 26.5 cm"
         }
       ],
       "image": "catalog-212.webp",
@@ -1653,16 +1605,16 @@
       "description": "150W RGB COB sun light, 3200-7000K adjustable, with remote & aluminum reflector, plug-in for colorful shooting.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "150W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-7000K"
+          "value": "3200–7000K"
         },
         {
           "label": "Voltage",
-          "value": "185-245V"
+          "value": "185–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1673,24 +1625,16 @@
           "value": "Integrated COB LED"
         },
         {
-          "label": "Runtime",
-          "value": "/"
-        },
-        {
           "label": "Package contents",
           "value": "Light + power cable + remote + aluminum reflector"
         },
         {
           "label": "Carton size",
-          "value": "52.5 × 48.5 × 71.5"
+          "value": "52.5 × 48.5 × 71.5 cm"
         },
         {
           "label": "Color box size",
           "value": "51 × 23.5 × 17.5c"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-226.webp",
@@ -1711,16 +1655,16 @@
       "description": "YM-70pro bi-color hair light, 20W COB, 3200-6500K adjustable, with remote & 5 color filters, plug-in for rim lighting.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "110-245V"
+          "value": "110–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1729,10 +1673,6 @@
         {
           "label": "LED count",
           "value": "Integrated COB LED"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -1745,10 +1685,6 @@
         {
           "label": "Color box size",
           "value": "200 × 95 × 283 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-240.webp",
@@ -1769,16 +1705,16 @@
       "description": "YM-S60 handheld COB light, 38W bi-color 3200-6500K, plug & rechargeable, with stand, reflector & diffuser.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "38W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "AC 185-245v DC9V-11V"
+          "value": "AC 185–245V DC9V–11V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1798,7 +1734,7 @@
         },
         {
           "label": "Carton size",
-          "value": "70 × 42 × 56"
+          "value": "70 × 42 × 56 cm"
         },
         {
           "label": "Color box size",
@@ -1806,7 +1742,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "6 × 1800 mAh"
+          "value": "6 × 1,800 mAh"
         }
       ],
       "image": "catalog-422.webp",
@@ -1827,16 +1763,16 @@
       "description": "YM-S60 handheld RGB COB light, 38W, 3200-6500K, plug & rechargeable, with stand, reflector & diffuser.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "38W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "AC 185-245v DC9V-11V"
+          "value": "AC 185–245V DC9V–11V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1856,7 +1792,7 @@
         },
         {
           "label": "Carton size",
-          "value": "70 × 42 × 56"
+          "value": "70 × 42 × 56 cm"
         },
         {
           "label": "Color box size",
@@ -1864,7 +1800,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "6 × 1800 mAh"
+          "value": "6 × 1,800 mAh"
         }
       ],
       "image": "catalog-436.webp",
@@ -1885,16 +1821,16 @@
       "description": "S100 handheld COB light, 60W bi-color 3200-6500K, rechargeable, with stand, reflector & diffuser.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "60W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "AC 185-245v DC9V-11V"
+          "value": "AC 185–245V DC9V–11V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1943,16 +1879,16 @@
       "description": "S100 RGB handheld COB light, 60W, 3200-6500K, rechargeable, with stand, reflector & diffuser.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "60W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "AC 185-245v DC9V-11V"
+          "value": "AC 185–245V DC9V–11V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -2001,16 +1937,16 @@
       "description": "LT18-1000 handheld COB light, 60W bi-color 3200-6500K, built-in battery, with reflector & diffuser.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "60W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "10-240v"
+          "value": "10–240V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -2059,16 +1995,16 @@
       "description": "YM80PRO 2.4G hair light, 30W COB, 3200-6500K adjustable, with 5 color filters, plug-in.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "30W"
         },
         {
           "label": "Color temperature",
-          "value": "3200-6500K"
+          "value": "3200–6500K"
         },
         {
           "label": "Voltage",
-          "value": "110-245V"
+          "value": "110–245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -2077,10 +2013,6 @@
         {
           "label": "LED count",
           "value": "Integrated COB LED"
-        },
-        {
-          "label": "Runtime",
-          "value": "/"
         },
         {
           "label": "Package contents",
@@ -2093,10 +2025,6 @@
         {
           "label": "Color box size",
           "value": "200 × 95 × 283 mm"
-        },
-        {
-          "label": "Battery capacity",
-          "value": "/"
         }
       ],
       "image": "catalog-492.webp",
@@ -2116,8 +2044,28 @@
       "description": "100W COB video light with high CRI, LCD display, remote & button control for video and live‑stream shooting.",
       "specs": [
         {
+          "label": "Power",
+          "value": "100W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "Warm white / cool white / neutral white"
+        },
+        {
           "label": "Input voltage",
-          "value": "175-265V 100W"
+          "value": "175–265V"
+        },
+        {
+          "label": "Control",
+          "value": "Remote + button"
+        },
+        {
+          "label": "Display",
+          "value": "LCD"
+        },
+        {
+          "label": "Package contents",
+          "value": "Premium package"
         },
         {
           "label": "Packaging",
@@ -2128,8 +2076,8 @@
           "value": "8"
         },
         {
-          "label": "Notes",
-          "value": "Premium package"
+          "label": "CRI",
+          "value": "> 95"
         }
       ],
       "image": "studio-015.webp",
@@ -2137,7 +2085,7 @@
       "categoryOrder": 3,
       "displayTitle": "PL-100",
       "searchText": "pl-100 pl-100 studio fill light photography & studio lighting 100w cob video light with high cri, lcd display, remote & button control for video and live‑stream shooting.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "studio",
@@ -2149,8 +2097,28 @@
       "description": "200W COB video light, high CRI with LCD screen, remote & button control for video and live‑stream shooting.",
       "specs": [
         {
+          "label": "Power",
+          "value": "200W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "Warm white / cool white / neutral white"
+        },
+        {
           "label": "Input voltage",
-          "value": "175-265V 200W"
+          "value": "175–265V"
+        },
+        {
+          "label": "Control",
+          "value": "Remote + button"
+        },
+        {
+          "label": "Display",
+          "value": "LCD"
+        },
+        {
+          "label": "Package contents",
+          "value": "Premium package"
         },
         {
           "label": "Packaging",
@@ -2161,8 +2129,8 @@
           "value": "4"
         },
         {
-          "label": "Notes",
-          "value": "Premium package"
+          "label": "CRI",
+          "value": "> 95"
         }
       ],
       "image": "studio-016.webp",
@@ -2170,7 +2138,7 @@
       "categoryOrder": 3,
       "displayTitle": "PL-200W",
       "searchText": "pl-200w pl-200w studio fill light photography & studio lighting 200w cob video light, high cri with lcd screen, remote & button control for video and live‑stream shooting.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "studio",
@@ -2182,8 +2150,28 @@
       "description": "300W COB video light, high CRI with LCD screen, remote & button control for high‑power video and live‑stream shooting.",
       "specs": [
         {
+          "label": "Power",
+          "value": "300W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "Warm white / cool white / neutral white"
+        },
+        {
           "label": "Input voltage",
-          "value": "175-265V 300W"
+          "value": "175–265V"
+        },
+        {
+          "label": "Control",
+          "value": "Remote + button"
+        },
+        {
+          "label": "Display",
+          "value": "LCD"
+        },
+        {
+          "label": "Package contents",
+          "value": "Premium package"
         },
         {
           "label": "Packaging",
@@ -2194,8 +2182,8 @@
           "value": "4"
         },
         {
-          "label": "Notes",
-          "value": "Premium package"
+          "label": "CRI",
+          "value": "> 95"
         }
       ],
       "image": "studio-017.webp",
@@ -2203,7 +2191,7 @@
       "categoryOrder": 3,
       "displayTitle": "PL-300W",
       "searchText": "pl-300w pl-300w studio fill light photography & studio lighting 300w cob video light, high cri with lcd screen, remote & button control for high‑power video and live‑stream shooting.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "studio",
@@ -2215,8 +2203,28 @@
       "description": "500W high‑power COB video light, high CRI with LCD screen, remote & button control for professional video and live‑stream shooting.",
       "specs": [
         {
+          "label": "Power",
+          "value": "500W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "Warm white / cool white / neutral white"
+        },
+        {
           "label": "Input voltage",
-          "value": "175-265V 500W"
+          "value": "175–265V"
+        },
+        {
+          "label": "Control",
+          "value": "Remote + button"
+        },
+        {
+          "label": "Display",
+          "value": "LCD"
+        },
+        {
+          "label": "Package contents",
+          "value": "Premium package + carrying bag"
         },
         {
           "label": "Packaging",
@@ -2227,8 +2235,8 @@
           "value": "4"
         },
         {
-          "label": "Notes",
-          "value": "Premium package + carrying bag"
+          "label": "CRI",
+          "value": "> 95"
         }
       ],
       "image": "studio-018.webp",
@@ -2248,8 +2256,28 @@
       "description": "100W RGB COB video light, high CRI & LCD screen, remote & button control for colorful video and live‑stream lighting.",
       "specs": [
         {
+          "label": "Power",
+          "value": "100W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "Warm white / cool white / neutral white + RGB"
+        },
+        {
           "label": "Input voltage",
-          "value": "175-265V 100W"
+          "value": "175–265V"
+        },
+        {
+          "label": "Control",
+          "value": "Remote + button"
+        },
+        {
+          "label": "Display",
+          "value": "LCD"
+        },
+        {
+          "label": "Package contents",
+          "value": "Bi-color + RGB, premium package"
         },
         {
           "label": "Packaging",
@@ -2260,8 +2288,8 @@
           "value": "8"
         },
         {
-          "label": "Notes",
-          "value": "Bi-color + RGB, premium package"
+          "label": "CRI",
+          "value": "> 95"
         }
       ],
       "image": "studio-019.webp",
@@ -2269,7 +2297,7 @@
       "categoryOrder": 3,
       "displayTitle": "PL-100RGB",
       "searchText": "pl-100rgb pl-100rgb studio fill light photography & studio lighting 100w rgb cob video light, high cri & lcd screen, remote & button control for colorful video and live‑stream lighting.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "studio",
@@ -2281,8 +2309,28 @@
       "description": "200W RGB COB video light, high CRI with LCD screen, remote & button control for creative colorful video and live‑stream lighting.",
       "specs": [
         {
+          "label": "Power",
+          "value": "200W"
+        },
+        {
+          "label": "Color temperature",
+          "value": "Warm white / cool white / neutral white + RGB"
+        },
+        {
           "label": "Input voltage",
-          "value": "175-265V 200W"
+          "value": "175–265V"
+        },
+        {
+          "label": "Control",
+          "value": "Remote + button"
+        },
+        {
+          "label": "Display",
+          "value": "LCD"
+        },
+        {
+          "label": "Package contents",
+          "value": "Bi-color + RGB, premium package"
         },
         {
           "label": "Packaging",
@@ -2293,8 +2341,8 @@
           "value": "4"
         },
         {
-          "label": "Notes",
-          "value": "Bi-color + RGB, premium package"
+          "label": "CRI",
+          "value": "> 95"
         }
       ],
       "image": "studio-020.webp",
@@ -2302,7 +2350,7 @@
       "categoryOrder": 3,
       "displayTitle": "PL-200RGB",
       "searchText": "pl-200rgb pl-200rgb studio fill light photography & studio lighting 200w rgb cob video light, high cri with lcd screen, remote & button control for creative colorful video and live‑stream lighting.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "studio",
@@ -2311,23 +2359,31 @@
       "category": "Studio Fill Light",
       "model": "PL-300RGB",
       "name": "PL-300RGB",
-      "description": "300W+90W RGB COB video light, high CRI 1‑100% dimmable, bi‑color & RGB, premium package for professional video and live‑stream shooting.",
+      "description": "300W + 90W RGB COB video light, high CRI 1‑100% dimmable, bi‑color & RGB, premium package for professional video and live‑stream shooting.",
       "specs": [
         {
           "label": "Power",
-          "value": "300W+90WRGB"
+          "value": "300W + 90W RGB"
         },
         {
           "label": "Color temperature",
-          "value": "2700-6500K"
+          "value": "2700–6500K"
         },
         {
           "label": "Input voltage",
-          "value": "175V-245V"
+          "value": "175–245V"
+        },
+        {
+          "label": "Light output",
+          "value": "11850 lm at 1 m"
         },
         {
           "label": "Dimming range",
-          "value": "1%-100%"
+          "value": "1–100%"
+        },
+        {
+          "label": "Package contents",
+          "value": "Bi-color + RGB, premium package"
         },
         {
           "label": "Packaging",
@@ -2339,27 +2395,23 @@
         },
         {
           "label": "Output current",
-          "value": "4000mA"
+          "value": "4000 mA"
         },
         {
           "label": "Output voltage",
           "value": "144V"
         },
         {
-          "label": "Illuminance (1 m)",
-          "value": "11850 lm (at 1 m)"
-        },
-        {
           "label": "CRI",
-          "value": "≧95"
+          "value": "≥95"
         }
       ],
       "image": "studio-021.webp",
       "id": "p047",
       "categoryOrder": 3,
       "displayTitle": "PL-300RGB",
-      "searchText": "pl-300rgb pl-300rgb studio fill light photography & studio lighting 300w+90w rgb cob video light, high cri 1‑100% dimmable, bi‑color & rgb, premium package for professional video and live‑stream shooting.",
-      "imageIsRepresentative": false
+      "searchText": "pl-300rgb pl-300rgb studio fill light photography & studio lighting 300w + 90w rgb cob video light, high cri 1‑100% dimmable, bi‑color & rgb, premium package for professional video and live‑stream shooting.",
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "catalog",
@@ -2372,7 +2424,7 @@
       "description": "YM-200 magnetic bi-color light, 20W, 2500-8500K adjustable, 1500mAh battery, plug & rechargeable.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
@@ -2401,7 +2453,7 @@
         },
         {
           "label": "Carton size",
-          "value": "47 × 47 × 62"
+          "value": "47 × 47 × 62 cm"
         },
         {
           "label": "Color box size",
@@ -2409,7 +2461,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "1500 mAh, 1 battery"
+          "value": "1,500 mAh, 1 battery"
         }
       ],
       "image": "catalog-254.webp",
@@ -2417,7 +2469,7 @@
       "categoryOrder": 4,
       "displayTitle": "YM-200 magnetic bi-color",
       "searchText": "ym-200 bi-color magnetic ym-200 magnetic bi-color video light photography & studio lighting ym-200 magnetic bi-color light, 20w, 2500-8500k adjustable, 1500mah battery, plug & rechargeable.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "catalog",
@@ -2430,7 +2482,7 @@
       "description": "YM-200 magnetic RGB light, 20W, 2500-8500K + full RGB, 1500mAh, plug & rechargeable.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
@@ -2459,7 +2511,7 @@
         },
         {
           "label": "Carton size",
-          "value": "47 × 47 × 62"
+          "value": "47 × 47 × 62 cm"
         },
         {
           "label": "Color box size",
@@ -2467,7 +2519,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "1500 mAh, 1 battery"
+          "value": "1,500 mAh, 1 battery"
         }
       ],
       "image": "catalog-268.webp",
@@ -2475,7 +2527,7 @@
       "categoryOrder": 4,
       "displayTitle": "YM-200 magnetic RGB",
       "searchText": "ym-200 rgb magnetic ym-200 magnetic rgb video light photography & studio lighting ym-200 magnetic rgb light, 20w, 2500-8500k + full rgb, 1500mah, plug & rechargeable.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "catalog",
@@ -2488,7 +2540,7 @@
       "description": "YM-200 Bluetooth magnetic bi-color light, 20W, 2500-8500K adjustable, Bluetooth control, plug & rechargeable.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
@@ -2517,7 +2569,7 @@
         },
         {
           "label": "Carton size",
-          "value": "47 × 47 × 62"
+          "value": "47 × 47 × 62 cm"
         },
         {
           "label": "Color box size",
@@ -2525,7 +2577,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "1500 mAh, 1 battery"
+          "value": "1,500 mAh, 1 battery"
         }
       ],
       "image": "catalog-282.webp",
@@ -2533,7 +2585,7 @@
       "categoryOrder": 4,
       "displayTitle": "YM-200 Bluetooth magnetic bi-color",
       "searchText": "ym-200d bluetooth bi-color magnetic ym-200 bluetooth magnetic bi-color video light photography & studio lighting ym-200 bluetooth magnetic bi-color light, 20w, 2500-8500k adjustable, bluetooth control, plug & rechargeable.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "catalog",
@@ -2546,7 +2598,7 @@
       "description": "YM-200 Bluetooth magnetic RGB light, 20W, 2500-8500K full color, Bluetooth control, plug & rechargeable, with phone clamp.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
@@ -2575,7 +2627,7 @@
         },
         {
           "label": "Carton size",
-          "value": "47 × 47 × 62"
+          "value": "47 × 47 × 62 cm"
         },
         {
           "label": "Color box size",
@@ -2583,7 +2635,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "1500 mAh, 1 battery"
+          "value": "1,500 mAh, 1 battery"
         }
       ],
       "image": "catalog-296.webp",
@@ -2591,7 +2643,7 @@
       "categoryOrder": 4,
       "displayTitle": "YM-200 Bluetooth magnetic RGB",
       "searchText": "ym-200d bluetooth rgb magnetic ym-200 bluetooth magnetic rgb video light photography & studio lighting ym-200 bluetooth magnetic rgb light, 20w, 2500-8500k full color, bluetooth control, plug & rechargeable, with phone clamp.",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "catalog",
@@ -2604,7 +2656,7 @@
       "description": "YM200D Bluetooth cage bi-color light, 20W, 2500-8500K adjustable, built-in battery, plug & rechargeable, with phone clamp.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
@@ -2633,7 +2685,7 @@
         },
         {
           "label": "Carton size",
-          "value": "57.5 × 54 × 35.5"
+          "value": "57.5 × 54 × 35.5 cm"
         },
         {
           "label": "Color box size",
@@ -2641,7 +2693,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "1500 mAh, 1 battery"
+          "value": "1,500 mAh, 1 battery"
         }
       ],
       "image": "catalog-352.webp",
@@ -2662,7 +2714,7 @@
       "description": "YM200D Bluetooth cage RGB light, 20W, 2500-8500K full color, built-in battery, plug & rechargeable, with phone clamp.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
@@ -2691,7 +2743,7 @@
         },
         {
           "label": "Carton size",
-          "value": "57.5 × 54 × 35.5"
+          "value": "57.5 × 54 × 35.5 cm"
         },
         {
           "label": "Color box size",
@@ -2699,7 +2751,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "1500 mAh, 1 battery"
+          "value": "1,500 mAh, 1 battery"
         }
       ],
       "image": "catalog-366.webp",
@@ -2720,7 +2772,7 @@
       "description": "YM-300 Bluetooth bi-color light, 20W, 2500-8500K adjustable, built-in battery, plug & rechargeable, with phone clamp.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
@@ -2749,7 +2801,7 @@
         },
         {
           "label": "Carton size",
-          "value": "47 × 47 × 62"
+          "value": "47 × 47 × 62 cm"
         },
         {
           "label": "Color box size",
@@ -2757,7 +2809,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "1500 mAh, 1 battery"
+          "value": "1,500 mAh, 1 battery"
         }
       ],
       "image": "catalog-380.webp",
@@ -2778,7 +2830,7 @@
       "description": "YM-300 Bluetooth RGB light, 20W, 2500-8500K full color, built-in battery, plug & rechargeable, with phone clamp.",
       "specs": [
         {
-          "label": "Actual power",
+          "label": "Power",
           "value": "20W"
         },
         {
@@ -2807,7 +2859,7 @@
         },
         {
           "label": "Carton size",
-          "value": "47 × 47 × 62"
+          "value": "47 × 47 × 62 cm"
         },
         {
           "label": "Color box size",
@@ -2815,7 +2867,7 @@
         },
         {
           "label": "Battery capacity",
-          "value": "1500 mAh, 1 battery"
+          "value": "1,500 mAh, 1 battery"
         }
       ],
       "image": "catalog-394.webp",
@@ -2845,11 +2897,11 @@
         },
         {
           "label": "Unit weight",
-          "value": "700g"
+          "value": "700 g"
         },
         {
           "label": "Carton size",
-          "value": "72 × 38 × 38"
+          "value": "72 × 38 × 38 cm"
         }
       ],
       "image": "catalog-506.webp",
@@ -2879,11 +2931,11 @@
         },
         {
           "label": "Unit weight",
-          "value": "700g"
+          "value": "700 g"
         },
         {
           "label": "Carton size",
-          "value": "72 × 38 × 38"
+          "value": "72 × 38 × 38 cm"
         }
       ],
       "image": "catalog-513.webp",
@@ -2900,11 +2952,23 @@
       "category": "Light Stand",
       "model": "Stainless steel 2.8 m",
       "name": "Stainless steel 2.8 m",
-      "description": "2.8m iron photography light stand with 1/4\" thread, stably support various photo fill‑in lights.",
+      "description": "2.8 m metal photography light stand with 1/4-inch thread, stably supports various photo fill lights.",
       "specs": [
         {
+          "label": "Material",
+          "value": "Metal"
+        },
+        {
+          "label": "Thread",
+          "value": "1/4-inch"
+        },
+        {
+          "label": "Height",
+          "value": "2.8 m"
+        },
+        {
           "label": "Packaging",
-          "value": "16"
+          "value": "110.5 × 45 × 27.5 cm"
         },
         {
           "label": "Packing quantity",
@@ -2915,7 +2979,7 @@
       "id": "p058",
       "categoryOrder": 5,
       "displayTitle": "Stainless steel 2.8 m",
-      "searchText": "stainless steel 2.8 m stainless steel 2.8 m light stand photography & studio lighting 2.8m iron photography light stand with 1/4\" thread, stably support various photo fill‑in lights.",
+      "searchText": "stainless steel 2.8 m stainless steel 2.8 m light stand photography & studio lighting 2.8 m metal photography light stand with 1/4-inch thread, stably supports various photo fill lights.",
       "imageIsRepresentative": false
     },
     {
@@ -2938,19 +3002,19 @@
         },
         {
           "label": "Packing weight",
-          "value": "9.2kg"
+          "value": "9.2 kg"
         },
         {
           "label": "Unit weight",
-          "value": "0.38kg"
+          "value": "0.38 kg"
         },
         {
           "label": "Carton size",
-          "value": "76 × 30.5 × 58.5"
+          "value": "76 × 30.5 × 58.5 cm"
         },
         {
           "label": "Color box size",
-          "value": "28.7 × 14.5 × 14.5"
+          "value": "28.7 × 14.5 × 14.5 cm"
         }
       ],
       "image": "catalog-520.webp",
@@ -2980,7 +3044,7 @@
         },
         {
           "label": "Packing weight",
-          "value": "8KG"
+          "value": "8 kg"
         },
         {
           "label": "Unit weight",
@@ -2988,11 +3052,11 @@
         },
         {
           "label": "Carton size",
-          "value": "66 × 26 × 84"
+          "value": "66 × 26 × 84 cm"
         },
         {
           "label": "Color box size",
-          "value": "16 × 16 × 84"
+          "value": "16 × 16 × 84 cm"
         }
       ],
       "image": "catalog-527.webp",
@@ -3030,11 +3094,11 @@
         },
         {
           "label": "Carton size",
-          "value": "76 × 29.5 × 59"
+          "value": "76 × 29.5 × 59 cm"
         },
         {
           "label": "Color box size",
-          "value": "14.5 × 14.5 × 28.5"
+          "value": "14.5 × 14.5 × 28.5 cm"
         }
       ],
       "image": "catalog-534.webp",
@@ -3054,20 +3118,24 @@
       "description": "ZS506-200 solar light, dual charging, 3 CCT, SOS flash and power bank for outdoor use.",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K + 3000K + red and blue burst flash"
         },
         {
           "label": "Battery",
-          "value": "Mono-Si 3.7V / 3,600 mAh lithium ternary"
+          "value": "3.7V / 3,600 mAh lithium ternary"
+        },
+        {
+          "label": "Solar Panel",
+          "value": "3.5W / 6V; size: 176 × 123 mm"
         },
         {
           "label": "LED Type",
-          "value": "2835 SMD; 192PCS"
+          "value": "2835 SMD; 192 pcs"
         },
         {
-          "label": "lighting time",
-          "value": "4-6H"
+          "label": "Lighting time",
+          "value": "4–6 hours"
         },
         {
           "label": "Material",
@@ -3079,15 +3147,11 @@
         },
         {
           "label": "Features",
-          "value": "Solar+AC Charge | 4-Step Light (White/Warm/Neutral) | SOS Flash | Power Bank"
+          "value": "Solar + AC Charge | 4-Step Light (White/Warm/Neutral) | SOS Flash | Power Bank"
         },
         {
           "label": "Accessories",
           "value": "charger-USB"
-        },
-        {
-          "label": "Solar Panels",
-          "value": "3.5W / 6V; size: 176 × 123 mm"
         }
       ],
       "image": "solar-005.webp",
@@ -3107,20 +3171,24 @@
       "description": "ZS507-200 solar light, dual charging, 3 CCT, SOS flash and power bank for outdoor use.",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K + 3000K + red and blue burst flash"
         },
         {
           "label": "Battery",
-          "value": "Mono-Si 3.7V / 3,600 mAh lithium ternary"
+          "value": "3.7V / 3,600 mAh lithium ternary"
+        },
+        {
+          "label": "Solar Panel",
+          "value": "3.5W / 6V; size: 176 × 123 mm"
         },
         {
           "label": "LED Type",
-          "value": "2835 SMD; 192PCS"
+          "value": "2835 SMD; 192 pcs"
         },
         {
-          "label": "lighting time",
-          "value": "4-6H"
+          "label": "Lighting time",
+          "value": "4–6 hours"
         },
         {
           "label": "Material",
@@ -3132,15 +3200,11 @@
         },
         {
           "label": "Features",
-          "value": "Solar+AC Charge | 4-Step Light (White/Warm/Neutral) | SOS Flash | Power Bank"
+          "value": "Solar + AC Charge | 4-Step Light (White/Warm/Neutral) | SOS Flash | Power Bank"
         },
         {
           "label": "Accessories",
           "value": "charger-USB"
-        },
-        {
-          "label": "Solar Panels",
-          "value": "3.5W / 6V; size: 176 × 123 mm"
         }
       ],
       "image": "solar-006.webp",
@@ -3160,20 +3224,24 @@
       "description": "ZS518-100 solar light, dual charging, 3 CCT, SOS flash and power bank for outdoor use.",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K + 3000K + red and blue burst flash"
         },
         {
           "label": "Battery",
-          "value": "Mono-Si 3.7V / 3,600 mAh lithium ternary"
+          "value": "3.7V / 3,600 mAh lithium ternary"
+        },
+        {
+          "label": "Solar Panel",
+          "value": "3W / 6V; size: 163 × 123 mm"
         },
         {
           "label": "LED Type",
-          "value": "2835 SMD; 280PCS"
+          "value": "2835 SMD; 280 pcs"
         },
         {
-          "label": "lighting time",
-          "value": "4-6H"
+          "label": "Lighting time",
+          "value": "4–6 hours"
         },
         {
           "label": "Material",
@@ -3185,15 +3253,11 @@
         },
         {
           "label": "Features",
-          "value": "Solar+AC Charge | 4-Step Light (White/Warm/Neutral) | SOS Flash | Power Bank"
+          "value": "Solar + AC Charge | 4-Step Light (White/Warm/Neutral) | SOS Flash | Power Bank"
         },
         {
           "label": "Accessories",
           "value": "charger-USB"
-        },
-        {
-          "label": "Solar Panels",
-          "value": "3W / 6V; size: 163 * 123 mm"
         }
       ],
       "image": "solar-007.webp",
@@ -3213,12 +3277,16 @@
       "description": "ZS520-200 light, 3-level dimming, red & blue strobe, LiFePO4 battery for camping & emergency warning",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K (Cool White)"
         },
         {
           "label": "Battery",
           "value": "3.2V / 10,000 mAh, 32700 × 2 LiFePO4"
+        },
+        {
+          "label": "LED Type",
+          "value": "5050 SMD × 72 pcs"
         },
         {
           "label": "Dimensions",
@@ -3229,16 +3297,16 @@
           "value": "6–10 hours (depending on mode)"
         },
         {
+          "label": "Charging time",
+          "value": "5–6 hours (AC charger)"
+        },
+        {
           "label": "Material",
           "value": "Die-cast aluminum + PC lens"
         },
         {
           "label": "Features",
           "value": "Red/blue strobe + 3-level dimming + AC charging"
-        },
-        {
-          "label": "Charging time",
-          "value": "5–6 hours (AC charger)"
         },
         {
           "label": "Packing quantity",
@@ -3250,11 +3318,7 @@
         },
         {
           "label": "Carton volume",
-          "value": "0.04431465 CBM"
-        },
-        {
-          "label": "LED",
-          "value": "5050 SMD × 72 pcs"
+          "value": "0.0443 CBM"
         }
       ],
       "image": "solar-008.webp",
@@ -3262,7 +3326,7 @@
       "categoryOrder": 7,
       "displayTitle": "ZS520-200",
       "searchText": "zs520-200 zs520-200 solar emergency light solar light zs520-200 light, 3-level dimming, red & blue strobe, lifepo4 battery for camping & emergency warning",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -3274,7 +3338,7 @@
       "description": "ZS520-300 light, 3-level dimming, red & blue strobe, large LiFePO4 battery for camping & emergency warning",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3283,35 +3347,31 @@
         },
         {
           "label": "LED Type",
-          "value": "5050 SMD, 120PCS"
+          "value": "5050 SMD, 120 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "6–10 hours (depending on mode)"
+        },
+        {
+          "label": "Charging time",
+          "value": "5–6 hours (AC charger)"
         },
         {
           "label": "Material",
           "value": "Die-Cast Al + PC Lens"
         },
         {
-          "label": "Lamp Size",
+          "label": "Lamp size",
           "value": "362 × 375 × 66 mm"
         },
         {
           "label": "Features",
-          "value": "Red/Blue Strobe + 3-Level Dimming + ⚡AC Charging"
+          "value": "Red/Blue Strobe + 3-Level Dimming + AC Charging"
         },
         {
           "label": "Applications",
-          "value": "Emergency ⛺ Camping ⚠️ Warning"
-        },
-        {
-          "label": "“1, Product Model",
-          "value": "ZS520-300"
-        },
-        {
-          "label": "Charging",
-          "value": "Time 5-6H (AC Charger)"
-        },
-        {
-          "label": "Lighting",
-          "value": "Time 6-10H (Dep. on Mode)"
+          "value": "Emergency Camping Warning"
         }
       ],
       "image": "solar-009.webp",
@@ -3319,7 +3379,7 @@
       "categoryOrder": 7,
       "displayTitle": "ZS520-300",
       "searchText": "zs520-300 zs520-300 solar emergency light solar light zs520-300 light, 3-level dimming, red & blue strobe, large lifepo4 battery for camping & emergency warning",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -3331,20 +3391,28 @@
       "description": "ZS606-25 solar light, smart light control, timer & remote, IP65, over 12h lighting time",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 4000mAh26700 × 1 (LiFePO4)"
+          "value": "3.2V / 4,000 mAh, 26700 × 1 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
-          "value": "Mono-Si 6V / 8W; size: 180 × 270 × 15 mm;"
+          "value": "Mono-Si 6V / 8W; size: 180 × 270 × 15 mm"
         },
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "2835 SMD, 84 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -3357,14 +3425,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD, 84PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-014.webp",
@@ -3384,7 +3444,7 @@
       "description": "ZS606-40 solar light, light sensor, timer & remote, IP65, runtime over 12 hours",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3400,6 +3460,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 137 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -3410,14 +3478,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD, 137PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-014.webp",
@@ -3425,7 +3485,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS606-40",
       "searchText": "zs606-40 zs606-40 solar floodlight solar light zs606-40 solar light, light sensor, timer & remote, ip65, runtime over 12 hours",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -3437,7 +3497,7 @@
       "description": "ZS606-60 solar light, light control, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3446,11 +3506,19 @@
         },
         {
           "label": "Solar Panel",
-          "value": "Mono-Si6V / 15W; size: 350 × 290 × 15 mm"
+          "value": "Mono-Si 6V / 15W; size: 350 × 290 × 15 mm"
         },
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "2835 SMD, 218 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -3463,14 +3531,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD, 218PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-014.webp",
@@ -3490,7 +3550,7 @@
       "description": "ZS606-100 solar light, light control, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3506,6 +3566,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 410 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -3516,14 +3584,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD, 410PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time>12H"
         }
       ],
       "image": "solar-016.webp",
@@ -3543,7 +3603,7 @@
       "description": "ZS606-200 solar light, light control, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3559,6 +3619,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 925 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -3569,14 +3637,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD, 925PCS."
-        },
-        {
-          "label": "lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-014.webp",
@@ -3596,7 +3656,7 @@
       "description": "XDCQ-50 solar light, motion sensor, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3612,6 +3672,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 180 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -3621,15 +3689,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD,180PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer"
         }
       ],
       "image": "solar-019.webp",
@@ -3649,12 +3709,12 @@
       "description": "XDCQ-100 solar light, motion sensor, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 15,000 mAh, 3200 × 3 (LiFePO4)"
+          "value": "3.2V / 15,000 mAh, 32700 × 3 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -3663,6 +3723,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "2835 SMD, 252 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -3674,15 +3742,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer ht"
-        },
-        {
-          "label": "LED",
-          "value": "Type.2835 SMD, 252PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer"
         }
       ],
       "image": "solar-019.webp",
@@ -3690,7 +3750,7 @@
       "categoryOrder": 8,
       "displayTitle": "XDCQ-100",
       "searchText": "xdcq-100 xdcq-100 solar floodlight solar light xdcq-100 solar light, motion sensor, timer & remote, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -3702,7 +3762,7 @@
       "description": "XDCQ-200 solar light, motion sensor, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3718,6 +3778,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 400 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -3727,15 +3795,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer ht"
-        },
-        {
-          "label": "LED",
-          "value": "Type.2835 SMD, 400PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time>12H"
+          "value": "Auto Sensor + Remote + Timer"
         }
       ],
       "image": "solar-019.webp",
@@ -3755,7 +3815,7 @@
       "description": "ZS607-40 solar light, light control, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3764,11 +3824,19 @@
         },
         {
           "label": "Solar Panel",
-          "value": "Mono-Si 6V / 8W; size: 180 × 270 × 15 mm;"
+          "value": "Mono-Si 6V / 8W; size: 180 × 270 × 15 mm"
         },
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "2835 SMD, 128 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -3781,14 +3849,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835SMD, 128PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-022.webp",
@@ -3808,7 +3868,7 @@
       "description": "ZS607-60 solar light, light control, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3824,6 +3884,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 200 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -3834,14 +3902,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD,200PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-022.webp",
@@ -3849,7 +3909,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS607-60",
       "searchText": "zs607-60 zs607-60 solar floodlight solar light zs607-60 solar light, light control, timer & remote, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -3861,7 +3921,7 @@
       "description": "ZS607-100 solar light, light control, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3870,11 +3930,19 @@
         },
         {
           "label": "Solar Panel",
-          "value": "Mono-Si6V / 15W; size: 350 × 290 × 15 mm"
+          "value": "Mono-Si 6V / 15W; size: 350 × 290 × 15 mm"
         },
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "2835 SMD, 308 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -3887,14 +3955,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD, 308PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-022.webp",
@@ -3914,7 +3974,7 @@
       "description": "ZS607-200 solar light, light control, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -3930,6 +3990,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 332 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -3940,14 +4008,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD, 332PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time>12H"
         }
       ],
       "image": "solar-022.webp",
@@ -3967,12 +4027,12 @@
       "description": "ZS607-300 solar light, light control, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 15,000 mAh, 32700 × 3(LiFePO4)"
+          "value": "3.2V / 15,000 mAh, 32700 × 3 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -3981,6 +4041,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "2835 SMD, 644 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -3993,14 +4061,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD, 644PCS."
-        },
-        {
-          "label": "lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-022.webp",
@@ -4020,7 +4080,7 @@
       "description": "BMTK-100 solar light, motion sensor, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4036,6 +4096,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 180 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -4045,15 +4113,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 2835 SMD,180PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer"
         }
       ],
       "image": "solar-027.webp",
@@ -4073,7 +4133,7 @@
       "description": "BMTK-200 solar light, motion sensor, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4089,6 +4149,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 252 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -4098,15 +4166,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer ht"
-        },
-        {
-          "label": "LED",
-          "value": "Type.2835 SMD, 252PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer"
         }
       ],
       "image": "solar-027.webp",
@@ -4114,7 +4174,7 @@
       "categoryOrder": 8,
       "displayTitle": "BMTK-200",
       "searchText": "bmtk-200 bmtk-200 solar floodlight solar light bmtk-200 solar light, motion sensor, timer & remote, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -4126,7 +4186,7 @@
       "description": "BMTK-300 solar light, motion sensor, timer & remote, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4142,6 +4202,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "2835 SMD, 400 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -4151,15 +4219,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer ht"
-        },
-        {
-          "label": "LED",
-          "value": "Type.2835 SMD, 400PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time>12H"
+          "value": "Auto Sensor + Remote + Timer"
         }
       ],
       "image": "solar-027.webp",
@@ -4179,7 +4239,7 @@
       "description": "ZS620-100 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4195,6 +4255,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 80 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -4204,15 +4272,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer +5-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 80PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 5-Step Battery"
         }
       ],
       "image": "solar-030.webp",
@@ -4232,12 +4292,12 @@
       "description": "ZS620-200 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 5,000 mAh, 32700 × 1(LiFePO4)"
+          "value": "3.2V / 5,000 mAh, 32700 × 1 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -4246,6 +4306,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5730 SMD, 180 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -4257,15 +4325,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer +5-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730SMD,180PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 5-Step Battery"
         }
       ],
       "image": "solar-030.webp",
@@ -4273,7 +4333,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS620-200",
       "searchText": "zs620-200 zs620-200 solar floodlight solar light zs620-200 solar light, motion sensor, remote & timer, battery indicator, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -4285,12 +4345,12 @@
       "description": "ZS620-300 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 10000mAh32700 × 2 (LiFePO4)"
+          "value": "3.2V / 10,000 mAh, 32700 × 2 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -4299,6 +4359,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5730 SMD, 252 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -4310,15 +4378,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 252PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 5-Step Battery"
         }
       ],
       "image": "solar-030.webp",
@@ -4338,7 +4398,7 @@
       "description": "ZS620-400 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4354,6 +4414,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 378 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -4363,15 +4431,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 378PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 4-Step Battery"
         }
       ],
       "image": "solar-030.webp",
@@ -4391,12 +4451,12 @@
       "description": "ZS615-100 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 5,000 mAh, 32700 × 1(LiFePO4)"
+          "value": "3.2V / 5,000 mAh, 32700 × 1 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -4405,6 +4465,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5054 SMD, 52 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -4416,15 +4484,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5054 SMD, 52PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 4-Step Battery"
         }
       ],
       "image": "solar-034.webp",
@@ -4444,7 +4504,7 @@
       "description": "ZS615-200 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4460,6 +4520,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5054 SMD, 69 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + PC Lens"
         },
@@ -4469,15 +4537,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5054 SMD, 69PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 4-Step Battery"
         }
       ],
       "image": "solar-034.webp",
@@ -4485,7 +4545,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS615-200",
       "searchText": "zs615-200 zs615-200 solar floodlight solar light zs615-200 solar light, motion sensor, remote & timer, battery indicator, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -4497,7 +4557,7 @@
       "description": "ZS615-300 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4513,6 +4573,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5054 SMD, 96 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + PC Lens"
         },
@@ -4522,15 +4590,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5054 SMD, 96PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 4-Step Battery"
         }
       ],
       "image": "solar-034.webp",
@@ -4550,7 +4610,7 @@
       "description": "ZS615-400 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4566,6 +4626,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5054 SMD, 153 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + PC Lens"
         },
@@ -4575,15 +4643,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5054 SMD, 153PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 4-Step Battery"
         }
       ],
       "image": "solar-034.webp",
@@ -4603,7 +4663,7 @@
       "description": "ZS608-40 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4619,6 +4679,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 66 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -4628,15 +4696,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 66PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 5-Step Battery"
         }
       ],
       "image": "solar-037.webp",
@@ -4644,7 +4704,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS608-40",
       "searchText": "zs608-40 zs608-40 solar floodlight solar light zs608-40 solar light, motion sensor, remote & timer, battery indicator, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -4656,7 +4716,7 @@
       "description": "ZS608-60 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4672,6 +4732,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 86 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "ABS + tempered glass"
         },
@@ -4681,15 +4749,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 86PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 5-Step Battery"
         }
       ],
       "image": "solar-038.webp",
@@ -4709,12 +4769,12 @@
       "description": "ZS608-100 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 15,000 mAh, 32700 × 3(LiFePO4)"
+          "value": "3.2V / 15,000 mAh, 32700 × 3 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -4723,6 +4783,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5730 SMD, 164 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -4734,15 +4802,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 164PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time>12H"
+          "value": "Auto Sensor + Remote + Timer + 5-Step Battery"
         }
       ],
       "image": "solar-037.webp",
@@ -4762,12 +4822,12 @@
       "description": "ZS608-200 solar light, motion sensor, remote & timer, battery indicator, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 20,000 mAh, 32700 × 4(LiFePO4)"
+          "value": "3.2V / 20,000 mAh, 32700 × 4 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -4776,6 +4836,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5730 SMD, 280 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -4787,15 +4855,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 280PCS."
-        },
-        {
-          "label": "lighting",
-          "value": "time > 12H"
+          "value": "Auto Sensor + Remote + Timer + 5-Step Battery"
         }
       ],
       "image": "solar-037.webp",
@@ -4815,12 +4875,12 @@
       "description": "ZS616-40 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 5,000 mAh, 32700 × 1(LiFePO4)"
+          "value": "3.2V / 5,000 mAh, 32700 × 1 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -4829,6 +4889,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5730 SMD, 72 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -4841,14 +4909,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 72PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -4868,7 +4928,7 @@
       "description": "ZS616-60 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4884,6 +4944,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 88 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "Die-Cast Al + Tempered Glass"
         },
@@ -4894,14 +4962,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 88PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -4909,7 +4969,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS616-60",
       "searchText": "zs616-60 zs616-60 solar floodlight solar light zs616-60 solar light, light control, remote & timer, die-cast al, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -4921,7 +4981,7 @@
       "description": "ZS616-100 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -4937,6 +4997,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 208 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "Die-Cast Al + Tempered Glass"
         },
@@ -4947,14 +5015,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 208PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time>12H"
         }
       ],
       "image": "solar-042.webp",
@@ -4974,12 +5034,12 @@
       "description": "ZS616-200 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 20,000 mAh, 32700 × 4(LiFePO4)"
+          "value": "3.2V / 20,000 mAh, 32700 × 4 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -4988,6 +5048,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5730 SMD, 400 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -5000,14 +5068,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 400PCS."
-        },
-        {
-          "label": "lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -5027,7 +5087,7 @@
       "description": "ZS616-300 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5043,6 +5103,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 672 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "Die-Cast Al + Tempered Glass"
         },
@@ -5053,14 +5121,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 672PCS."
-        },
-        {
-          "label": "lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -5080,12 +5140,12 @@
       "description": "ZS616-500 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 30,000 mAh, 36700 × 6(LiFePO4)"
+          "value": "3.2V / 30,000 mAh, 32700 × 6 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -5094,6 +5154,14 @@
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5730 SMD, 1054 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -5106,14 +5174,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 1054PCS."
-        },
-        {
-          "label": "lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -5133,7 +5193,7 @@
       "description": "ZS626-120 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5149,6 +5209,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 113 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "Die-Cast Al + Tempered Glass"
         },
@@ -5159,14 +5227,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 113PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5186,7 +5246,7 @@
       "description": "ZS626-200 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5202,6 +5262,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 225 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "Die-Cast Al + Tempered Glass"
         },
@@ -5212,14 +5280,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 225PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5227,7 +5287,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS626-200",
       "searchText": "zs626-200 zs626-200 solar floodlight solar light zs626-200 solar light, light control, remote & timer, die-cast al, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -5239,7 +5299,7 @@
       "description": "ZS626-300 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5255,24 +5315,24 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 400 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "Die-Cast Al + Tempered Glass"
         },
         {
+          "label": "Lamp size",
+          "value": "360 × 310 × 56 mm"
+        },
+        {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "Lamp",
-          "value": "size360 × 310 × 56 mm"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 400PCS."
-        },
-        {
-          "label": "Lighting",
-          "value": "time>12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5292,7 +5352,7 @@
       "description": "ZS626-400 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5308,6 +5368,14 @@
           "value": "IP65"
         },
         {
+          "label": "LED Type",
+          "value": "5730 SMD, 648 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
+        },
+        {
           "label": "Material",
           "value": "Die-Cast Al + Tempered Glass"
         },
@@ -5318,14 +5386,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "LED",
-          "value": "Type. 5730 SMD, 648PCS."
-        },
-        {
-          "label": "lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5345,20 +5405,28 @@
       "description": "ZS626-600 solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 30,000 mAh, 32700 × 6 (LiFePO4 Battery)"
+          "value": "3.2V / 30,000 mAh, 32700 × 6 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
-          "value": "Mono-Si Pane 6V / 40W; size: 350 × 680 × 15 mm"
+          "value": "Mono-Si Panel 6V / 40W; size: 350 × 680 × 15 mm"
         },
         {
           "label": "Protection level",
           "value": "IP65"
+        },
+        {
+          "label": "LED Type",
+          "value": "5730 SMD, 1122 pcs"
+        },
+        {
+          "label": "Lighting time",
+          "value": "> 12 hours"
         },
         {
           "label": "Material",
@@ -5371,14 +5439,6 @@
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "SMD",
-          "value": "lamp beads. 5730 lamp beads, 1122PCS."
-        },
-        {
-          "label": "lighting",
-          "value": "time > 12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5398,7 +5458,7 @@
       "description": "XM-200w solar light, light sensor, remote & timer, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5415,23 +5475,23 @@
         },
         {
           "label": "LED Type",
-          "value": "5730 SMD,81PCS"
+          "value": "5730 SMD, 81 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
-          "value": "Die-Cast Al Body +Tempered Glass"
+          "value": "Die-Cast Al Body + Tempered Glass"
         },
         {
           "label": "Lamp size",
-          "value": "210 * 242 * 70 mm"
+          "value": "210 × 242 × 70 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+Fast"
+          "value": "Auto Light + Remote + Timer + Fast"
         }
       ],
       "image": "solar-053.webp",
@@ -5451,7 +5511,7 @@
       "description": "XM-300W solar light, light sensor, remote & timer, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5468,23 +5528,23 @@
         },
         {
           "label": "LED Type",
-          "value": "5730 SMD, 174PCS"
+          "value": "5730 SMD, 174 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
-          "value": "Die-Cast Al Body +Tempered Glass"
+          "value": "Die-Cast Al Body + Tempered Glass"
         },
         {
           "label": "Lamp size",
-          "value": "257 * 286* 70 mm"
+          "value": "257 × 286 × 70 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+Fast"
+          "value": "Auto Light + Remote + Timer + Fast"
         },
         {
           "label": "Accessories",
@@ -5496,7 +5556,7 @@
       "categoryOrder": 8,
       "displayTitle": "XM-300w",
       "searchText": "xm-300w xm-300w solar floodlight solar light xm-300w solar light, light sensor, remote & timer, die-cast al, ip65, 16-24h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -5508,12 +5568,12 @@
       "description": "XM-400W solar light, light sensor, remote & timer, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 20,000 mAh, 32700 × 4(LiFePO4)"
+          "value": "3.2V / 20,000 mAh, 32700 × 4 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -5525,11 +5585,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5730 SMD, 170PCS"
+          "value": "5730 SMD, 170 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -5541,7 +5601,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+Fast"
+          "value": "Auto Light + Remote + Timer + Fast"
         },
         {
           "label": "Accessories",
@@ -5565,12 +5625,12 @@
       "description": "CY-100w solar light, light sensor, remote & timer, battery level indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 15000mAh32700 × 3 (LiFePO4)"
+          "value": "3.2V / 15,000 mAh, 32700 × 3 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -5582,11 +5642,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 80PCS"
+          "value": "5054 SMD, 80 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -5594,11 +5654,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "252* 182 × 62 mm"
+          "value": "252 × 182 × 62 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-056.webp",
@@ -5618,7 +5678,7 @@
       "description": "CY-200W solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5635,11 +5695,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 120PCS"
+          "value": "5054 SMD, 120 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -5651,7 +5711,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-056.webp",
@@ -5659,7 +5719,7 @@
       "categoryOrder": 8,
       "displayTitle": "CY-200W",
       "searchText": "cy-200w cy-200w solar floodlight solar light cy-200w solar light, light sensor, remote & timer, battery indicator, die-cast al, ip65, 16-24h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -5671,12 +5731,12 @@
       "description": "CY-300W solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 30,000 mAh ,32700 × 6(LiFePO4)"
+          "value": "3.2V / 30,000 mAh, 32700 × 6 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -5688,11 +5748,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 169PCS"
+          "value": "5054 SMD, 169 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -5704,7 +5764,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-056.webp",
@@ -5724,12 +5784,12 @@
       "description": "CY-400W solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 40,000 mAh (LiFePO4)，32700 × 8(LiFePO4)"
+          "value": "3.2V / 40,000 mAh, 32700 × 8 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -5741,11 +5801,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 238PCS"
+          "value": "5054 SMD, 238 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -5757,7 +5817,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-056.webp",
@@ -5777,7 +5837,7 @@
       "description": "ZS611-100 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5786,15 +5846,15 @@
         },
         {
           "label": "Solar Panel",
-          "value": "Mono-Si 6V / 25W; size: 350 * 450 * 17 mm"
+          "value": "Mono-Si 6V / 25W; size: 350 × 450 × 17 mm"
         },
         {
-          "label": "protection level",
+          "label": "Protection level",
           "value": "IP65"
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 52PCS"
+          "value": "5054 SMD, 52 pcs"
         },
         {
           "label": "Material",
@@ -5806,7 +5866,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         },
         {
           "label": "Accessories",
@@ -5830,7 +5890,7 @@
       "description": "ZS611-200 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5838,12 +5898,16 @@
           "value": "3.2V / 15,000 mAh, 32700 × 3 (LiFePO4)"
         },
         {
-          "label": "protection level",
+          "label": "Solar Panel",
+          "value": "Mono-Si 6V / 30W; size: 350 × 530 × 17 mm"
+        },
+        {
+          "label": "Protection level",
           "value": "IP65"
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 94PCS"
+          "value": "5054 SMD, 94 pcs"
         },
         {
           "label": "Material",
@@ -5855,15 +5919,11 @@
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         },
         {
           "label": "Accessories",
           "value": "Bracket | 5m cable | Remote | Screws"
-        },
-        {
-          "label": "Solar Panels",
-          "value": "Mono-Si 6V / 30W; size: 350 * 530 * 17 mm"
         }
       ],
       "image": "solar-060.webp",
@@ -5871,7 +5931,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS611-200",
       "searchText": "zs611-200 zs611-200 solar floodlight solar light zs611-200 solar light, light sensor, remote & timer, battery indicator, die-cast al, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -5883,7 +5943,7 @@
       "description": "ZS611-300 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5891,12 +5951,16 @@
           "value": "3.2V / 20,000 mAh, 32700 × 5 (LiFePO4)"
         },
         {
-          "label": "protection level",
+          "label": "Solar Panel",
+          "value": "Mono-Si 6V / 35W; size: 350 × 630 × 17 mm"
+        },
+        {
+          "label": "Protection level",
           "value": "IP65"
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 118PCS"
+          "value": "5054 SMD, 118 pcs"
         },
         {
           "label": "Material",
@@ -5908,15 +5972,11 @@
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         },
         {
           "label": "Accessories",
           "value": "Bracket | 5m cable | Remote | Screws"
-        },
-        {
-          "label": "Solar Panels",
-          "value": "Mono-Si 6V / 35W; size: 350 * 630 * 17 mm"
         }
       ],
       "image": "solar-061.webp",
@@ -5924,7 +5984,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS611-300",
       "searchText": "zs611-300 zs611-300 solar floodlight solar light zs611-300 solar light, light sensor, remote & timer, battery indicator, die-cast al, ip65, over 12h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -5936,7 +5996,7 @@
       "description": "ZS611-100A solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -5944,12 +6004,16 @@
           "value": "3.2V / 10,000 mAh, 32700 × 2 (LiFePO4)"
         },
         {
-          "label": "protection level",
+          "label": "Solar Panel",
+          "value": "Mono-Si 6V / 25W; size: 350 × 450 × 17 mm"
+        },
+        {
+          "label": "Protection level",
           "value": "IP65"
         },
         {
           "label": "LED Type",
-          "value": "2835 SMD, 128PCS"
+          "value": "2835 SMD, 128 pcs"
         },
         {
           "label": "Material",
@@ -5966,10 +6030,6 @@
         {
           "label": "Accessories",
           "value": "Bracket | 5m cable | Remote | Screws"
-        },
-        {
-          "label": "Solar Panels",
-          "value": "Mono-Si 6V / 25W; size: 350 * 450 * 17 mm"
         }
       ],
       "image": "solar-062.webp",
@@ -5989,24 +6049,24 @@
       "description": "ZS611-200A solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 15,000 mAh, 32700 × 3(LiFePO4)"
+          "value": "3.2V / 15,000 mAh, 32700 × 3 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
-          "value": "Mono-Si 6V / 30W; size: 350 * 530 * 17 mm"
+          "value": "Mono-Si 6V / 30W; size: 350 × 530 × 17 mm"
         },
         {
-          "label": "protection level",
+          "label": "Protection level",
           "value": "IP65"
         },
         {
           "label": "LED Type",
-          "value": "2835 SMD, 200PCS"
+          "value": "2835 SMD, 200 pcs"
         },
         {
           "label": "Material",
@@ -6042,24 +6102,24 @@
       "description": "ZS611-300A solar light, light control, remote & timer, die-cast Al, IP65, over 12h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 20,000 mAh, 32700 × 4(LiFePO4)"
+          "value": "3.2V / 20,000 mAh, 32700 × 4 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
-          "value": "Mono-Si 6V / 35W; size: 350 * 630 * 17 mm"
+          "value": "Mono-Si 6V / 35W; size: 350 × 630 × 17 mm"
         },
         {
-          "label": "protection level",
+          "label": "Protection level",
           "value": "IP65"
         },
         {
           "label": "LED Type",
-          "value": "2835 SMD, 312PCS"
+          "value": "2835 SMD, 312 pcs"
         },
         {
           "label": "Material",
@@ -6095,7 +6155,7 @@
       "description": "ZS610-200 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6112,11 +6172,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 66PCS"
+          "value": "5054 SMD, 66 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H\""
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6124,11 +6184,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "270 * 215 * 66 mm"
+          "value": "270 × 215 × 66 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+5-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 5-Level + Fast"
         }
       ],
       "image": "solar-068.webp",
@@ -6148,7 +6208,7 @@
       "description": "ZS610-300 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6165,11 +6225,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5050 SMD, 91PCS"
+          "value": "5050 SMD, 91 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6177,11 +6237,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "315 * 238 * 67 mm"
+          "value": "315 × 238 × 67 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-068.webp",
@@ -6201,7 +6261,7 @@
       "description": "ZS610-400 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6218,11 +6278,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5730 SMD, 144PCS"
+          "value": "5730 SMD, 144 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H\""
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6230,15 +6290,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "350 * 285 * 76 mm"
+          "value": "350 × 285 × 76 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
-        },
-        {
-          "label": "\"1, Product Model",
-          "value": "ZS610-400"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-068.webp",
@@ -6258,7 +6314,7 @@
       "description": "ZS613-200 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6275,11 +6331,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5730 SMD, 208PCS"
+          "value": "5730 SMD, 208 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H\""
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6287,11 +6343,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "270 * 215 * 66 mm"
+          "value": "270 × 215 × 66 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-068.webp",
@@ -6299,7 +6355,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS613-200",
       "searchText": "zs613-200 zs613-200 solar floodlight solar light zs613-200 solar light, light sensor, remote & timer, battery indicator, die-cast al, ip65, 16-24h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -6311,7 +6367,7 @@
       "description": "ZS613-300 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6328,11 +6384,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5730 SMD, 356PCS"
+          "value": "5730 SMD, 356 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6340,11 +6396,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "315 * 238 * 67 mm"
+          "value": "315 × 238 × 67 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-068.webp",
@@ -6364,12 +6420,12 @@
       "description": "ZS613-400 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 20000 mAh32700 × 4 (LiFePO4)"
+          "value": "3.2V / 20,000 mAh, 32700 × 4 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -6381,11 +6437,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5730 SMD, 638PCS"
+          "value": "5730 SMD, 638 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H\""
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6393,15 +6449,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "350 * 285 * 76 mm"
+          "value": "350 × 285 × 76 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
-        },
-        {
-          "label": "\"1, Product Model",
-          "value": "ZS613-400"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-068.webp",
@@ -6421,7 +6473,7 @@
       "description": "ZS619-200 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6438,11 +6490,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 72PCS"
+          "value": "5054 SMD, 72 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6450,11 +6502,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "270 * 215 * 66 mm"
+          "value": "270 × 215 × 66 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-071.webp",
@@ -6462,7 +6514,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS619-200",
       "searchText": "zs619-200 zs619-200 solar floodlight solar light zs619-200 solar light, light sensor, remote & timer, battery indicator, die-cast al, ip65, 16-24h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -6474,12 +6526,12 @@
       "description": "ZS619-300 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 20000mAh32700 × 4 (LiFePO4)"
+          "value": "3.2V / 20,000 mAh, 32700 × 4 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -6491,11 +6543,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 120PCS"
+          "value": "5054 SMD, 120 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6503,11 +6555,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "315 * 238 * 67 mm"
+          "value": "315 × 238 × 67 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-071.webp",
@@ -6527,12 +6579,12 @@
       "description": "ZS619-400 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
           "label": "Battery",
-          "value": "3.2V / 25,000 mAh, 36700 × 5 (LiFePO4)"
+          "value": "3.2V / 25,000 mAh, 32700 × 5 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -6544,11 +6596,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 170PCS"
+          "value": "5054 SMD, 170 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6560,7 +6612,7 @@
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-071.webp",
@@ -6580,7 +6632,7 @@
       "description": "ZS619-500 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6597,11 +6649,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 170PCS"
+          "value": "5054 SMD, 170 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6609,11 +6661,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "350 * 285 * 76 mm"
+          "value": "350 × 285 × 76 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-075.webp",
@@ -6633,7 +6685,7 @@
       "description": "ZS619-600 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6650,11 +6702,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 170PCS"
+          "value": "5054 SMD, 170 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6662,11 +6714,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "350 * 285 * 76 mm"
+          "value": "350 × 285 × 76 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-075.webp",
@@ -6674,7 +6726,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS619-600",
       "searchText": "zs619-600 zs619-600 solar floodlight solar light zs619-600 solar light, light sensor, remote & timer, battery indicator, die-cast al, ip65, 16-24h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -6686,7 +6738,7 @@
       "description": "ZS619-700 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6703,11 +6755,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 170PCS"
+          "value": "5054 SMD, 170 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6715,11 +6767,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "350 * 285 * 76 mm"
+          "value": "350 × 285 × 76 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-075.webp",
@@ -6739,7 +6791,7 @@
       "description": "ZS619-800 solar light, light sensor, remote & timer, battery indicator, die-cast Al, IP65, 16-24h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6756,11 +6808,11 @@
         },
         {
           "label": "LED Type",
-          "value": "5054 SMD, 170PCS"
+          "value": "5054 SMD, 170 pcs"
         },
         {
           "label": "Lighting time",
-          "value": "16-24H"
+          "value": "16–24 hours"
         },
         {
           "label": "Material",
@@ -6768,11 +6820,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "350 * 285 * 76 mm"
+          "value": "350 × 285 × 76 mm"
         },
         {
           "label": "Features",
-          "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+          "value": "Auto Light + Remote + Timer + 4-Level + Fast"
         }
       ],
       "image": "solar-075.webp",
@@ -6792,7 +6844,7 @@
       "description": "ZS612-300 solar light, light control, remote & timer, die-cast Al, IP65, 18-26h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6800,16 +6852,20 @@
           "value": "3.2V / 40,000 mAh (LiFePO4)"
         },
         {
+          "label": "Solar Panel",
+          "value": "Mono-Si 60W / 6V; size: 670 × 530 × 25 mm"
+        },
+        {
           "label": "Protection level",
           "value": "IP65"
         },
         {
           "label": "LED Type",
-          "value": "3030 SMD, 200PCS"
+          "value": "3030 SMD, 200 pcs"
         },
         {
-          "label": "lighting time",
-          "value": "18-26H"
+          "label": "Lighting time",
+          "value": "18–26 hours"
         },
         {
           "label": "Material",
@@ -6817,19 +6873,11 @@
         },
         {
           "label": "Lamp size",
-          "value": "325 *320 * 100 mm"
+          "value": "325 × 320 × 100 mm"
         },
         {
           "label": "Features",
           "value": "Smart Light Control + Remote + Timer"
-        },
-        {
-          "label": "“ 1, Product Model",
-          "value": "ZS612-300"
-        },
-        {
-          "label": "Solar Panels",
-          "value": "Mono-Si 60W / 6V; size: 670 * 530 * 25 mm"
         }
       ],
       "image": "solar-078.webp",
@@ -6837,7 +6885,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS612-300",
       "searchText": "zs612-300 zs612-300 solar floodlight solar light zs612-300 solar light, light control, remote & timer, die-cast al, ip65, 18-26h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -6849,7 +6897,7 @@
       "description": "ZS612-400 solar light, light control, remote & timer, die-cast Al, IP65, 18-26h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6866,11 +6914,11 @@
         },
         {
           "label": "LED Type",
-          "value": "3030 SMD, 200PCS"
+          "value": "3030 SMD, 200 pcs"
         },
         {
-          "label": "lighting time",
-          "value": "18-26H”"
+          "label": "Lighting time",
+          "value": "18–26 hours"
         },
         {
           "label": "Material",
@@ -6878,7 +6926,7 @@
         },
         {
           "label": "Lamp size",
-          "value": "325 *320 * 100 mm"
+          "value": "325 × 320 × 100 mm"
         },
         {
           "label": "Features",
@@ -6890,7 +6938,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS612-400",
       "searchText": "zs612-400 zs612-400 solar floodlight solar light zs612-400 solar light, light control, remote & timer, die-cast al, ip65, 18-26h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -6902,7 +6950,7 @@
       "description": "ZS612-500 solar light, light control, remote & timer, die-cast Al, IP65, 18-26h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6919,11 +6967,11 @@
         },
         {
           "label": "LED Type",
-          "value": "3030 SMD, 200PCS"
+          "value": "3030 SMD, 200 pcs"
         },
         {
-          "label": "lighting time",
-          "value": "18-26H”"
+          "label": "Lighting time",
+          "value": "18–26 hours"
         },
         {
           "label": "Material",
@@ -6931,7 +6979,7 @@
         },
         {
           "label": "Lamp size",
-          "value": "325 *320 * 100 mm"
+          "value": "325 × 320 × 100 mm"
         },
         {
           "label": "Features",
@@ -6943,7 +6991,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS612-500",
       "searchText": "zs612-500 zs612-500 solar floodlight solar light zs612-500 solar light, light control, remote & timer, die-cast al, ip65, 18-26h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     },
     {
       "sourceKey": "solar",
@@ -6955,7 +7003,7 @@
       "description": "ZS612-600 solar light, light control, remote & timer, die-cast Al, IP65, 18-26h runtime",
       "specs": [
         {
-          "label": "CCT",
+          "label": "Color temperature",
           "value": "6500K"
         },
         {
@@ -6972,11 +7020,11 @@
         },
         {
           "label": "LED Type",
-          "value": "3030 SMD, 200PCS"
+          "value": "3030 SMD, 200 pcs"
         },
         {
-          "label": "lighting time",
-          "value": "18-26H”"
+          "label": "Lighting time",
+          "value": "18–26 hours"
         },
         {
           "label": "Material",
@@ -6996,7 +7044,7 @@
       "categoryOrder": 8,
       "displayTitle": "ZS612-600",
       "searchText": "zs612-600 zs612-600 solar floodlight solar light zs612-600 solar light, light control, remote & timer, die-cast al, ip65, 18-26h runtime",
-      "imageIsRepresentative": false
+      "imageIsRepresentative": true
     }
   ]
 }
