@@ -216,7 +216,7 @@
         },
         {
           "label": "Color temperature",
-          "value": "2700–6500K"
+          "value": "2700-6500k"
         },
         {
           "label": "Input",
@@ -498,11 +498,11 @@
         },
         {
           "label": "Color temperature",
-          "value": "2500–9900K"
+          "value": "2500-9900k"
         },
         {
           "label": "Voltage",
-          "value": "5V / 2A"
+          "value": "5V2A"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -556,11 +556,11 @@
         },
         {
           "label": "Color temperature",
-          "value": "2500–9900K"
+          "value": "2500-9900k"
         },
         {
           "label": "Voltage",
-          "value": "12V / 2.5A"
+          "value": "12V2.5A"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -614,11 +614,11 @@
         },
         {
           "label": "Color temperature",
-          "value": "2500–9900K"
+          "value": "2500-9900k"
         },
         {
           "label": "Voltage",
-          "value": "12V / 2.5A"
+          "value": "12V2.5A"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -676,7 +676,7 @@
         },
         {
           "label": "Voltage",
-          "value": "5V / 2A"
+          "value": "5V2A"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -734,7 +734,7 @@
         },
         {
           "label": "Voltage",
-          "value": "110–240V"
+          "value": "110-240"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -750,7 +750,7 @@
         },
         {
           "label": "Package contents",
-          "value": "Light + manual + charging cable + hot shoe + diffuser"
+          "value": "Package: light + manual + charging cable + hot shoe + diffuser"
         },
         {
           "label": "Carton size",
@@ -904,11 +904,11 @@
         },
         {
           "label": "Color temperature",
-          "value": "2500–9900K"
+          "value": "2500-9900k"
         },
         {
           "label": "Voltage",
-          "value": "USB Type-C"
+          "value": "TYPe-C"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -966,7 +966,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1024,7 +1024,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1082,7 +1082,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1140,7 +1140,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1198,7 +1198,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1256,7 +1256,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1314,7 +1314,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1372,7 +1372,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1430,7 +1430,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1488,7 +1488,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1546,7 +1546,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1604,7 +1604,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1662,7 +1662,7 @@
         },
         {
           "label": "Voltage",
-          "value": "185–245V"
+          "value": "185-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1720,7 +1720,7 @@
         },
         {
           "label": "Voltage",
-          "value": "110–245V"
+          "value": "110-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1778,7 +1778,7 @@
         },
         {
           "label": "Voltage",
-          "value": "AC 185–245V, DC 9–11V"
+          "value": "AC 185-245v DC9V-11V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1836,7 +1836,7 @@
         },
         {
           "label": "Voltage",
-          "value": "AC 185–245V, DC 9–11V"
+          "value": "AC 185-245v DC9V-11V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1894,7 +1894,7 @@
         },
         {
           "label": "Voltage",
-          "value": "AC 185–245V, DC 9–11V"
+          "value": "AC 185-245v DC9V-11V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -1952,7 +1952,7 @@
         },
         {
           "label": "Voltage",
-          "value": "AC 185–245V, DC 9–11V"
+          "value": "AC 185-245v DC9V-11V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -2010,7 +2010,7 @@
         },
         {
           "label": "Voltage",
-          "value": "10–240V"
+          "value": "10-240v"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -2068,7 +2068,7 @@
         },
         {
           "label": "Voltage",
-          "value": "110–245V"
+          "value": "110-245V"
         },
         {
           "label": "Plug-in / rechargeable",
@@ -3286,20 +3286,32 @@
           "value": "5050 SMD, 120PCS"
         },
         {
+          "label": "Material",
+          "value": "Die-Cast Al + PC Lens"
+        },
+        {
           "label": "Lamp Size",
           "value": "362 × 375 × 66 mm"
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "Features",
+          "value": "Red/Blue Strobe + 3-Level Dimming + ⚡AC Charging"
         },
         {
-          "label": "Gross weight",
-          "value": "14 kg"
+          "label": "Applications",
+          "value": "Emergency ⛺ Camping ⚠️ Warning"
         },
         {
-          "label": "Carton volume",
-          "value": "0.054353975 CBM"
+          "label": "“1, Product Model",
+          "value": "ZS520-300"
+        },
+        {
+          "label": "Charging",
+          "value": "Time 5-6H (AC Charger)"
+        },
+        {
+          "label": "Lighting",
+          "value": "Time 6-10H (Dep. on Mode)"
         }
       ],
       "image": "solar-009.webp",
@@ -3324,7 +3336,7 @@
         },
         {
           "label": "Battery",
-          "value": "3.2V / 4000 mAh, 26700 × 1 (LiFePO4)"
+          "value": "3.2V / 4000mAh26700 × 1 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -3347,12 +3359,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD, 84PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "20"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-014.webp",
@@ -3400,12 +3412,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD, 137PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-014.webp",
@@ -3453,12 +3465,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD, 218PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-014.webp",
@@ -3506,12 +3518,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD, 410PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time>12H"
         }
       ],
       "image": "solar-016.webp",
@@ -3559,12 +3571,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD, 925PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-014.webp",
@@ -3612,12 +3624,12 @@
           "value": "Auto Sensor + Remote +Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD,180PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "0"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-019.webp",
@@ -3665,12 +3677,12 @@
           "value": "Auto Sensor + Remote +Timer ht"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type.2835 SMD, 252PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "0"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-019.webp",
@@ -3718,12 +3730,12 @@
           "value": "Auto Sensor + Remote +Timer ht"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type.2835 SMD, 400PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "0"
+          "label": "Lighting",
+          "value": "time>12H"
         }
       ],
       "image": "solar-019.webp",
@@ -3771,12 +3783,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835SMD, 128PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "20"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-022.webp",
@@ -3824,12 +3836,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD,200PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-022.webp",
@@ -3877,12 +3889,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD, 308PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-022.webp",
@@ -3930,12 +3942,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD, 332PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time>12H"
         }
       ],
       "image": "solar-022.webp",
@@ -3983,12 +3995,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD, 644PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-022.webp",
@@ -4036,12 +4048,12 @@
           "value": "Auto Sensor + Remote +Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 2835 SMD,180PCS."
         },
         {
-          "label": "Packaging size",
-          "value": "480 × 300 × 520 mm*20pcs"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-027.webp",
@@ -4089,12 +4101,12 @@
           "value": "Auto Sensor + Remote +Timer ht"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type.2835 SMD, 252PCS."
         },
         {
-          "label": "Packaging size",
-          "value": "550 × 350 × 325 mm*10pcs"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-027.webp",
@@ -4142,12 +4154,12 @@
           "value": "Auto Sensor + Remote +Timer ht"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type.2835 SMD, 400PCS."
         },
         {
-          "label": "Packaging size",
-          "value": "375 × 325 × 370 mm*5pcs"
+          "label": "Lighting",
+          "value": "time>12H"
         }
       ],
       "image": "solar-027.webp",
@@ -4195,12 +4207,12 @@
           "value": "Auto Sensor + Remote +Timer +5-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 80PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "6"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-030.webp",
@@ -4248,12 +4260,12 @@
           "value": "Auto Sensor + Remote +Timer +5-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730SMD,180PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "6"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-030.webp",
@@ -4278,7 +4290,7 @@
         },
         {
           "label": "Battery",
-          "value": "3.2V / 10000 mAh, 32700 × 2 (LiFePO4)"
+          "value": "3.2V / 10000mAh32700 × 2 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -4301,12 +4313,12 @@
           "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 252PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-030.webp",
@@ -4354,12 +4366,12 @@
           "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 378PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-030.webp",
@@ -4407,12 +4419,12 @@
           "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5054 SMD, 52PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "6"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-034.webp",
@@ -4460,12 +4472,12 @@
           "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5054 SMD, 69PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "6"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-034.webp",
@@ -4513,12 +4525,12 @@
           "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5054 SMD, 96PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-034.webp",
@@ -4566,12 +4578,12 @@
           "value": "Auto Sensor + Remote +Timer + 4-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5054 SMD, 153PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-034.webp",
@@ -4619,12 +4631,12 @@
           "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 66PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-037.webp",
@@ -4672,12 +4684,12 @@
           "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 86PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-038.webp",
@@ -4725,12 +4737,12 @@
           "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 164PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time>12H"
         }
       ],
       "image": "solar-037.webp",
@@ -4778,12 +4790,12 @@
           "value": "Auto Sensor + Remote +Timer + 5-Step Battery"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 280PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-037.webp",
@@ -4831,12 +4843,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 72PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "20"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -4884,12 +4896,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 88PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -4937,12 +4949,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 208PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time>12H"
         }
       ],
       "image": "solar-042.webp",
@@ -4990,12 +5002,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 400PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -5043,12 +5055,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 672PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -5096,12 +5108,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 1054PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-042.webp",
@@ -5149,12 +5161,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 113PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5202,12 +5214,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 225PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "10"
+          "label": "Lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5251,16 +5263,16 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "Lamp",
+          "value": "size360 × 310 × 56 mm"
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 400PCS."
         },
         {
-          "label": "Carton volume",
-          "value": "0.047 CBM"
+          "label": "Lighting",
+          "value": "time>12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5308,12 +5320,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "LED",
+          "value": "Type. 5730 SMD, 648PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5361,12 +5373,12 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
-          "label": "Accessories",
-          "value": "Bracket | 5m cable | Remote | Screws"
+          "label": "SMD",
+          "value": "lamp beads. 5730 lamp beads, 1122PCS."
         },
         {
-          "label": "Packing quantity",
-          "value": "5"
+          "label": "lighting",
+          "value": "time > 12H"
         }
       ],
       "image": "solar-048.webp",
@@ -5558,7 +5570,7 @@
         },
         {
           "label": "Battery",
-          "value": "3.2V / 15000 mAh, 32700 × 3 (LiFePO4)"
+          "value": "3.2V / 15000mAh32700 × 3 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -5664,7 +5676,7 @@
         },
         {
           "label": "Battery",
-          "value": "3.2V / 30,000 mAh, 32700 × 6 (LiFePO4)"
+          "value": "3.2V / 30,000 mAh ,32700 × 6(LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -5717,7 +5729,7 @@
         },
         {
           "label": "Battery",
-          "value": "3.2V / 40,000 mAh (LiFePO4), 32700 × 8 (LiFePO4)"
+          "value": "3.2V / 40,000 mAh (LiFePO4)，32700 × 8(LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -6223,6 +6235,10 @@
         {
           "label": "Features",
           "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+        },
+        {
+          "label": "\"1, Product Model",
+          "value": "ZS610-400"
         }
       ],
       "image": "solar-068.webp",
@@ -6382,6 +6398,10 @@
         {
           "label": "Features",
           "value": "Auto Light+Remote+ Timer+4-Level+Fast"
+        },
+        {
+          "label": "\"1, Product Model",
+          "value": "ZS613-400"
         }
       ],
       "image": "solar-068.webp",
@@ -6459,7 +6479,7 @@
         },
         {
           "label": "Battery",
-          "value": "3.2V / 20000 mAh, 32700 × 4 (LiFePO4)"
+          "value": "3.2V / 20000mAh32700 × 4 (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -6618,7 +6638,7 @@
         },
         {
           "label": "Battery",
-          "value": "3.2V / 50,0 mAh (LiFePO4)"
+          "value": "3.2V / 50,000 mAh (LiFePO4)"
         },
         {
           "label": "Solar Panel",
@@ -6804,6 +6824,10 @@
           "value": "Smart Light Control + Remote + Timer"
         },
         {
+          "label": "“ 1, Product Model",
+          "value": "ZS612-300"
+        },
+        {
           "label": "Solar Panels",
           "value": "Mono-Si 60W / 6V; size: 670 * 530 * 25 mm"
         }
@@ -6846,7 +6870,7 @@
         },
         {
           "label": "lighting time",
-          "value": "18–26 hours"
+          "value": "18-26H”"
         },
         {
           "label": "Material",
@@ -6899,7 +6923,7 @@
         },
         {
           "label": "lighting time",
-          "value": "18–26 hours"
+          "value": "18-26H”"
         },
         {
           "label": "Material",
@@ -6952,7 +6976,7 @@
         },
         {
           "label": "lighting time",
-          "value": "18–26 hours"
+          "value": "18-26H”"
         },
         {
           "label": "Material",
