@@ -1541,11 +1541,12 @@ main:focus {
 
 .catalog-card .product-media {
   aspect-ratio: 1 / 1;
+  background: #fff;
 }
 
 .catalog-card .product-media img {
   object-fit: contain;
-  padding: 18px;
+  padding: 0;
 }
 
 .catalog-card .product-media-category {
