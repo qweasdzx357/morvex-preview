@@ -1055,12 +1055,12 @@
           "value": "/"
         }
       ],
-      "image": "catalog-058.webp",
+      "image": "catalog-058-cob.webp",
       "id": "p022",
       "categoryOrder": 3,
       "displayTitle": "COB sun light 100W",
       "searchText": "ym600ss cob sun light bi-color cob sun light 100w studio fill light photography & studio lighting cob sun light 100, 100w integrated cob, 3200-6500k adjustable, remote control, plug-in.",
-      "imageIsRepresentative": true
+      "imageIsRepresentative": false
     },
     {
       "sourceKey": "catalog",
@@ -1287,12 +1287,12 @@
           "value": "/"
         }
       ],
-      "image": "catalog-184.webp",
+      "image": "catalog-800bi-bi-single.webp",
       "id": "p026",
       "categoryOrder": 3,
       "displayTitle": "YM-800BI bi-color 150W single light",
       "searchText": "ym-800bi bi-color 150w single light ym-800bi bi-color 150w single light studio fill light photography & studio lighting ym-800bi tri-color cob light, 150w, 3200-7000k adjustable, with remote, plug-in for photography & live streaming.",
-      "imageIsRepresentative": true
+      "imageIsRepresentative": false
     },
     {
       "sourceKey": "catalog",
@@ -1345,12 +1345,12 @@
           "value": "/"
         }
       ],
-      "image": "catalog-198.webp",
+      "image": "catalog-800bi-bi-kit.webp",
       "id": "p027",
       "categoryOrder": 3,
       "displayTitle": "COB sun light 150W",
       "searchText": "ym-800bi bi-color 150w single light + aluminum reflector kit cob sun light 150w studio fill light photography & studio lighting 150w cob sun light, 3200-7000k adjustable, with remote & aluminum reflector, plug-in for live & shooting.",
-      "imageIsRepresentative": true
+      "imageIsRepresentative": false
     },
     {
       "sourceKey": "catalog",
@@ -1403,12 +1403,12 @@
           "value": "/"
         }
       ],
-      "image": "catalog-212.webp",
+      "image": "catalog-800bi-rgb-single.webp",
       "id": "p028",
       "categoryOrder": 3,
       "displayTitle": "LED sun light 150W RGB",
       "searchText": "ym-800bi rgb 150w single light led sun light 150w rgb studio fill light photography & studio lighting 150w rgb cob sun light, 3200-7000k adjustable, with remote, plug-in colorful fill light for shooting & live streaming.",
-      "imageIsRepresentative": true
+      "imageIsRepresentative": false
     },
     {
       "sourceKey": "catalog",
@@ -1461,12 +1461,12 @@
           "value": "/"
         }
       ],
-      "image": "catalog-226.webp",
+      "image": "catalog-800bi-rgb-kit.webp",
       "id": "p029",
       "categoryOrder": 3,
       "displayTitle": "COB sun light 150W RGB + aluminum reflector",
       "searchText": "ym-800bi rgb 150w single light + aluminum reflector kit cob sun light 150w rgb + aluminum reflector studio fill light photography & studio lighting 150w rgb cob sun light, 3200-7000k adjustable, with remote & aluminum reflector, plug-in for colorful live & shooting.",
-      "imageIsRepresentative": true
+      "imageIsRepresentative": false
     },
     {
       "sourceKey": "catalog",
