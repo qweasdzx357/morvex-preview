@@ -719,8 +719,8 @@ main:focus {
 
 .factory-gallery {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
 }
 
 .factory-gallery figure {
@@ -1263,7 +1263,14 @@ main:focus {
   }
 
   .factory-gallery {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .factory-gallery figcaption {
+    padding: 9px 10px 10px;
+    font-size: 0.68rem;
+    line-height: 1.35;
   }
 
   .process-list li:first-child {
@@ -1750,11 +1757,37 @@ main:focus {
 
   .catalog-primary-filters {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
   }
 
   .catalog-filter {
-    justify-content: space-between;
+    justify-content: center;
+    gap: 4px;
+    padding: 8px 6px;
+    font-size: 0.64rem;
+    white-space: nowrap;
+  }
+
+  .catalog-filter span {
+    font-size: 0.6rem;
+  }
+
+  .catalog-subfilters {
+    flex-wrap: nowrap;
+    margin-right: -15px;
+    padding-right: 15px;
+    padding-bottom: 8px;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .catalog-subfilter {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
   }
 
   .catalog-footer {
