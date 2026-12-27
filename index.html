@@ -28,10 +28,10 @@
     <meta name="twitter:image:alt" content="MORVEX studio lighting and product packaging" />
     <link rel="preload" as="image" href="rgb-18.webp" fetchpriority="high" />
     <link rel="icon" href="morvex-logo-blue.png" type="image/png" />
-    <link rel="stylesheet" href="styles.css?v=16" />
-    <script src="site-config.js?v=16" defer></script>
-    <script src="products.js?v=16" defer></script>
-    <script src="app.js?v=16" defer></script>
+    <link rel="stylesheet" href="styles.css?v=17" />
+    <script src="site-config.js?v=17" defer></script>
+    <script src="products.js?v=17" defer></script>
+    <script src="app.js?v=17" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -197,7 +197,12 @@
                   supplied catalog is included.
                 </p>
               </div>
-              <p class="catalog-count" id="catalog-count">135 products</p>
+              <div class="catalog-heading-actions">
+                <p class="catalog-count" id="catalog-count">135 products</p>
+                <button class="button button--secondary button--compact" id="download-products" type="button">
+                  Download product list
+                </button>
+              </div>
             </div>
 
             <div class="catalog-toolbar">
@@ -461,6 +466,39 @@
             </li>
           </ol>
         </div>
+
+        <div class="container customization-wrap">
+          <div class="customization-heading">
+            <p class="eyebrow">Customization scope</p>
+            <h3>Build the range around your market.</h3>
+            <p>
+              The catalog provides the starting platform. Final configuration,
+              branding and packaging are confirmed with the Zhanhong team.
+            </p>
+          </div>
+          <div class="customization-grid">
+            <article>
+              <span>01</span>
+              <h4>Appearance</h4>
+              <p>Housing color, finish, logo placement and product presentation.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h4>Specifications</h4>
+              <p>Power, color temperature, battery, controls and accessories.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h4>Packaging</h4>
+              <p>Retail box, carton, labels, manuals and market-specific artwork.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h4>Program support</h4>
+              <p>Configuration review, branding coordination and production planning.</p>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section class="contact-section" id="contact">
@@ -486,6 +524,15 @@
                 <dd>Europe, America, Southeast Asia, Middle East</dd>
               </div>
             </dl>
+            <div class="inquiry-checklist">
+              <span>Helpful details for a faster reply</span>
+              <ul>
+                <li>Model, product family or reference image</li>
+                <li>Estimated quantity and target market</li>
+                <li>Required specifications or certifications</li>
+                <li>Packaging, branding and delivery requirements</li>
+              </ul>
+            </div>
           </div>
 
           <div class="contact-form-wrap">
@@ -560,8 +607,8 @@
                 Prepare inquiry
               </button>
               <p class="form-note" id="form-note">
-                This prototype prepares an inquiry summary. It does not send
-                email until a contact inbox or CRM is connected.
+                Complete the form to prepare a structured inquiry. Copy or
+                download the summary and share it with the MORVEX team.
               </p>
             </form>
 
@@ -579,12 +626,41 @@
               <button class="button button--primary button--wide" id="copy-inquiry" type="button">
                 Copy inquiry summary
               </button>
+              <button class="button button--secondary button--wide result-download" id="download-inquiry" type="button">
+                Download inquiry
+              </button>
               <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
             </section>
           </div>
         </div>
       </section>
     </main>
+
+    <dialog class="product-modal" id="product-modal" aria-labelledby="product-modal-title">
+      <div class="product-modal-panel">
+        <button class="product-modal-close" id="product-modal-close" type="button" aria-label="Close product details">×</button>
+        <div class="product-modal-media" id="product-modal-media"></div>
+        <div class="product-modal-copy">
+          <p class="eyebrow" id="product-modal-category"></p>
+          <h2 id="product-modal-title"></h2>
+          <p class="product-modal-model" id="product-modal-model"></p>
+          <p class="product-modal-description" id="product-modal-description"></p>
+          <div class="product-modal-specs" id="product-modal-specs"></div>
+          <div class="product-modal-actions">
+            <button class="button button--primary js-product" id="product-modal-inquiry" type="button">
+              Ask about this model
+            </button>
+            <button class="button button--secondary" id="product-modal-download" type="button">
+              Download specifications
+            </button>
+          </div>
+          <p class="product-modal-note">
+            Representative specifications are shown for catalog review. Final
+            configuration, branding and packaging are confirmed per project.
+          </p>
+        </div>
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <div class="container footer-inner">
@@ -613,8 +689,8 @@
         </nav>
       </div>
       <div class="container footer-bottom">
-        <span>© 2026 MORVEX</span>
-        <span>Guangzhou Zhanhong Electronics Co., Ltd.</span>
+        <span>© 2026 MORVEX · Guangzhou Zhanhong Electronics Co., Ltd.</span>
+        <span>Specifications and availability are subject to confirmation.</span>
       </div>
     </footer>
   </body>

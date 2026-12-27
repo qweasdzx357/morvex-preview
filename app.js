@@ -241,6 +241,18 @@ const catalogLoadMore = document.querySelector("#catalog-load-more");
 const catalogSearch = document.querySelector("#catalog-search");
 const catalogPrimaryButtons = document.querySelectorAll("[data-primary]");
 const catalogCards = document.querySelectorAll("[data-catalog-primary]");
+const downloadProductsButton = document.querySelector("#download-products");
+const downloadInquiryButton = document.querySelector("#download-inquiry");
+const productModal = document.querySelector("#product-modal");
+const productModalClose = document.querySelector("#product-modal-close");
+const productModalMedia = document.querySelector("#product-modal-media");
+const productModalCategory = document.querySelector("#product-modal-category");
+const productModalTitle = document.querySelector("#product-modal-title");
+const productModalModel = document.querySelector("#product-modal-model");
+const productModalDescription = document.querySelector("#product-modal-description");
+const productModalSpecs = document.querySelector("#product-modal-specs");
+const productModalInquiry = document.querySelector("#product-modal-inquiry");
+const productModalDownload = document.querySelector("#product-modal-download");
 
 const categoryOrder = catalogData.categories || [];
 const categoryCounts = catalogData.stats?.categories || {};
@@ -260,6 +272,55 @@ const escapeHtml = (value) =>
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#039;");
+
+const productById = new Map(
+  (catalogData.products || []).map((product) => [String(product.id), product])
+);
+let activeModalProduct = null;
+
+const productImageMarkup = (product, className = "") => {
+  if (!product.image) {
+    return `<div class="product-modal-placeholder ${className}">
+      <strong>${escapeHtml(product.model)}</strong>
+      <span>Product photo available on request</span>
+    </div>`;
+  }
+  return `<img class="${className}" src="${escapeHtml(product.image)}" alt="${escapeHtml(product.imageIsRepresentative ? `Representative image for ${product.displayTitle || product.model}` : product.displayTitle || product.model)}" width="720" height="720" />`;
+};
+
+const productSpecsMarkup = (product, className = "") => {
+  const specs = product.specs || [];
+  if (!specs.length) return "";
+  return `<dl class="${className}">${specs.map(
+    (spec) => `<div><dt>${escapeHtml(spec.label)}</dt><dd>${escapeHtml(spec.value)}</dd></div>`
+  ).join("")}</dl>`;
+};
+
+const closeProductModal = () => {
+  if (!productModal) return;
+  if (productModal.open) productModal.close();
+  document.body.classList.remove("modal-open");
+  activeModalProduct = null;
+};
+
+const openProductModal = (productId) => {
+  const product = productById.get(String(productId));
+  if (!product || !productModal) return;
+  activeModalProduct = product;
+  if (productModalMedia) productModalMedia.innerHTML = productImageMarkup(product, "product-modal-image");
+  if (productModalCategory) productModalCategory.textContent = `${product.category} · ${product.primaryCategory}`;
+  if (productModalTitle) productModalTitle.textContent = product.displayTitle || product.name || product.model;
+  if (productModalModel) productModalModel.textContent = product.model;
+  if (productModalDescription) productModalDescription.textContent = product.description;
+  if (productModalSpecs) productModalSpecs.innerHTML = productSpecsMarkup(product, "product-modal-spec-list");
+  if (productModalInquiry) {
+    productModalInquiry.dataset.product = product.model;
+    productModalInquiry.dataset.interest = product.primaryCategory;
+  }
+  document.body.classList.add("modal-open");
+  productModal.showModal();
+  productModalClose?.focus({ preventScroll: true });
+};
 
 const normalizePrimary = (value) => {
   if (value === "Photography & Studio Lighting") return "Photography & Studio Lighting";
@@ -330,9 +391,14 @@ const productCardHtml = (product) => {
         ${title !== product.model ? `<p class="product-model">${escapeHtml(product.model)}</p>` : ""}
         <p class="product-description">${escapeHtml(product.description)}</p>
         ${specs ? `<dl class="product-specs">${specs}</dl>` : ""}
-        <button class="text-button js-product" type="button" data-interest="${escapeHtml(product.primaryCategory)}" data-product="${escapeHtml(product.model)}">
-          Ask about this model
-        </button>
+        <div class="product-actions">
+          <button class="text-button" type="button" data-product-view="${escapeHtml(product.id)}">
+            View details
+          </button>
+          <button class="text-button js-product" type="button" data-interest="${escapeHtml(product.primaryCategory)}" data-product="${escapeHtml(product.model)}">
+            Ask about this model
+          </button>
+        </div>
       </div>
     </article>`;
 };
@@ -350,11 +416,14 @@ const renderCatalog = () => {
         <button class="button button--secondary" type="button" data-clear-filters>Clear filters</button>
       </div>`;
   if (catalogSummary) {
+    const productLabel = products.length === 1 ? "product" : "products";
     catalogSummary.textContent = products.length
-      ? `Showing ${shown.length} of ${products.length} products`
+      ? `Showing ${shown.length} of ${products.length} ${productLabel}`
       : "No products match this filter.";
   }
-  if (catalogCount) catalogCount.textContent = `${products.length} products`;
+  if (catalogCount) {
+    catalogCount.textContent = `${products.length} ${products.length === 1 ? "product" : "products"}`;
+  }
   if (catalogLoadMore) {
     catalogLoadMore.hidden = shown.length >= products.length;
     const remaining = products.length - shown.length;
@@ -412,10 +481,78 @@ catalogLoadMore?.addEventListener("click", () => {
 });
 
 catalogGrid?.addEventListener("click", (event) => {
+  const viewButton = event.target.closest("[data-product-view]");
+  if (viewButton) {
+    openProductModal(viewButton.dataset.productView);
+    return;
+  }
   if (!event.target.closest("[data-clear-filters]")) return;
   catalogState.query = "";
   if (catalogSearch) catalogSearch.value = "";
   setCatalogPrimary("all");
+});
+
+productModalClose?.addEventListener("click", closeProductModal);
+productModal?.addEventListener("click", (event) => {
+  if (event.target === productModal) closeProductModal();
+});
+productModal?.addEventListener("close", () => {
+  document.body.classList.remove("modal-open");
+  activeModalProduct = null;
+});
+productModalInquiry?.addEventListener("click", () => {
+  closeProductModal();
+});
+
+const downloadTextFile = (filename, text, type = "text/plain;charset=utf-8") => {
+  const blob = new Blob([text], { type });
+  const url = URL.createObjectURL(blob);
+  const anchor = document.createElement("a");
+  anchor.href = url;
+  anchor.download = filename;
+  document.body.appendChild(anchor);
+  anchor.click();
+  anchor.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+
+const csvCell = (value) => `"${String(value ?? "").replaceAll('"', '""')}"`;
+
+downloadProductsButton?.addEventListener("click", () => {
+  const header = ["Division", "Category", "Model", "Description", "Specifications"];
+  const rows = (catalogData.products || []).map((product) => [
+    product.primaryCategory,
+    product.category,
+    product.model,
+    product.description,
+    (product.specs || []).map((spec) => `${spec.label}: ${spec.value}`).join(" | "),
+  ]);
+  const csv = [header, ...rows].map((row) => row.map(csvCell).join(",")).join("\r\n");
+  downloadTextFile("morvex-product-list.csv", `\ufeff${csv}\r\n`, "text/csv;charset=utf-8");
+});
+
+downloadInquiryButton?.addEventListener("click", () => {
+  if (!inquirySummary) return;
+  downloadTextFile("morvex-inquiry.txt", `${inquirySummary}\n`);
+});
+
+productModalDownload?.addEventListener("click", () => {
+  if (!activeModalProduct) return;
+  const product = activeModalProduct;
+  const lines = [
+    "MORVEX product specification",
+    "",
+    `Model: ${product.model}`,
+    `Division: ${product.primaryCategory}`,
+    `Category: ${product.category}`,
+    `Description: ${product.description}`,
+    "",
+    "Specifications:",
+    ...(product.specs || []).map((spec) => `- ${spec.label}: ${spec.value}`),
+    "",
+    "Representative specifications are shown for catalog review. Final configuration, branding and packaging are confirmed per project.",
+  ];
+  downloadTextFile(`morvex-${String(product.model).replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-specs.txt`, lines.join("\n"));
 });
 
 if (catalogData.products.length) renderCatalog();
