@@ -28,10 +28,10 @@
     <meta name="twitter:image:alt" content="MORVEX studio lighting and product packaging" />
     <link rel="preload" as="image" href="rgb-18.webp" fetchpriority="high" />
     <link rel="icon" href="morvex-logo-blue.png" type="image/png" />
-    <link rel="stylesheet" href="styles.css?v=29" />
-    <script src="site-config.js?v=29" defer></script>
-    <script src="products.js?v=29" defer></script>
-    <script src="app.js?v=29" defer></script>
+    <link rel="stylesheet" href="styles.css?v=30" />
+    <script src="site-config.js?v=30" defer></script>
+    <script src="products.js?v=30" defer></script>
+    <script src="app.js?v=30" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -60,7 +60,40 @@
         </button>
 
         <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-          <a href="#products">Products</a>
+          <div class="nav-dropdown">
+            <button
+              class="nav-dropdown-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="products-menu"
+            >
+              Products
+              <span class="nav-dropdown-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="nav-dropdown-menu" id="products-menu" aria-label="Product categories">
+              <div class="nav-menu-head">
+                <span class="nav-menu-kicker">Product catalog</span>
+                <a class="nav-menu-all" href="#products" data-nav-primary="all">View all 135 products</a>
+              </div>
+              <div class="nav-menu-groups">
+                <div class="nav-menu-group">
+                  <a class="nav-menu-primary" href="#products" data-nav-primary="Photography &amp; Studio Lighting">Photography &amp; Studio Lighting</a>
+                  <a href="#products" data-nav-primary="Photography &amp; Studio Lighting" data-nav-category="Ring Light">Ring Light</a>
+                  <a href="#products" data-nav-primary="Photography &amp; Studio Lighting" data-nav-category="Contrast Lamp">Contrast Lamp</a>
+                  <a href="#products" data-nav-primary="Photography &amp; Studio Lighting" data-nav-category="Fill Light">Fill Light</a>
+                  <a href="#products" data-nav-primary="Photography &amp; Studio Lighting" data-nav-category="Studio Fill Light">Studio Fill Light</a>
+                  <a href="#products" data-nav-primary="Photography &amp; Studio Lighting" data-nav-category="Video Light">Video Light</a>
+                  <a href="#products" data-nav-primary="Photography &amp; Studio Lighting" data-nav-category="Light Stand">Light Stand</a>
+                  <a href="#products" data-nav-primary="Photography &amp; Studio Lighting" data-nav-category="Softbox">Softbox</a>
+                </div>
+                <div class="nav-menu-group">
+                  <a class="nav-menu-primary" href="#products" data-nav-primary="Solar Light">Solar Light</a>
+                  <a href="#products" data-nav-primary="Solar Light" data-nav-category="Solar Emergency Light">Solar Emergency Light</a>
+                  <a href="#products" data-nav-primary="Solar Light" data-nav-category="Solar Floodlight">Solar Floodlight</a>
+                </div>
+              </div>
+            </div>
+          </div>
           <a href="#studio">Studio</a>
           <a href="#solar">Solar</a>
           <a href="#factory">Factory</a>
