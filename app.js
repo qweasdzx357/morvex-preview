@@ -28,7 +28,12 @@ if (menuToggle && siteNav) {
     document.body.classList.toggle("menu-open", willOpen);
   });
 
-  navLinks.forEach((link) => link.addEventListener("click", closeMenu));
+  navLinks.forEach((link) =>
+    link.addEventListener("click", () => {
+      closeMenu();
+      navDropdownToggle?.blur();
+    })
+  );
 
   window.matchMedia("(min-width: 921px)").addEventListener("change", (event) => {
     if (event.matches) closeMenu();
@@ -307,6 +312,19 @@ const catalogState = {
   visible: catalogBatchSize,
 };
 
+const countPrimary = (primary) => {
+  if (primary === "all") return catalogData.stats?.total || 0;
+  return primaryCounts[primary] || 0;
+};
+
+document.querySelectorAll("[data-count-primary]").forEach((element) => {
+  element.textContent = String(countPrimary(element.dataset.countPrimary));
+});
+
+document.querySelectorAll("[data-count-category]").forEach((element) => {
+  element.textContent = String(categoryCounts[element.dataset.countCategory] || 0);
+});
+
 const escapeHtml = (value) =>
   String(value ?? "")
     .replaceAll("&", "&amp;")
@@ -368,6 +386,19 @@ const normalizePrimary = (value) => {
   if (value === "Photography & Studio Lighting") return "Photography & Studio Lighting";
   if (value === "Solar Light") return "Solar Light";
   return "all";
+};
+
+const syncCategoryNavigation = () => {
+  document.querySelectorAll("[data-nav-primary]").forEach((link) => {
+    const primary = normalizePrimary(link.dataset.navPrimary);
+    const category = link.dataset.navCategory || "all";
+    const isCurrent = primary === catalogState.primary && category === catalogState.category;
+    if (isCurrent) {
+      link.setAttribute("aria-current", "true");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
 };
 
 const filteredProducts = () => {
@@ -489,6 +520,7 @@ const setCatalogSelection = (primary, category = "all") => {
   catalogState.visible = catalogBatchSize;
   syncCatalogPrimaryButtons();
   renderCatalog();
+  syncCategoryNavigation();
 };
 
 const setCatalogPrimary = (primary) => setCatalogSelection(primary, "all");
@@ -528,6 +560,7 @@ catalogSubfilters?.addEventListener("click", (event) => {
   catalogState.category = button.dataset.category;
   catalogState.visible = catalogBatchSize;
   renderCatalog();
+  syncCategoryNavigation();
 });
 
 catalogSearch?.addEventListener("input", () => {
@@ -616,4 +649,7 @@ productModalDownload?.addEventListener("click", () => {
   downloadTextFile(`morvex-${String(product.model).replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-specs.txt`, lines.join("\n"));
 });
 
-if (catalogData.products.length) renderCatalog();
+if (catalogData.products.length) {
+  renderCatalog();
+  syncCategoryNavigation();
+}
